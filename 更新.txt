@@ -1,0 +1,15 @@
+hugo  108版本，主题2021版本
+其他框架：mkdocs、gitbook
+1、先创建ssh密钥
+2、再创建仓库
+git init
+先提交本地仓库
+git add .
+git commit -m "first commit"
+创建main分支，关联远程仓库，推送到远程仓库
+git branch -M main
+git remote add origin git@github.com:zzt0341011/blog2.git
+git push -u origin main
+
+更新博客
+
