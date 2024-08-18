@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 
 <head>
-  <meta name="generator" content="Hugo 0.82.1" />
+  <meta name="generator" content="Hugo 0.108.0">
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Hugo uses the excellent Go html/template library for its template engine. It is an extremely lightweight engine that provides a very small amount of logic. In our experience that it is just the right amount of logic to be able to create a good static website. If you have used other template systems from different languages or frameworks you will find a lot of similarities in Go templates.
@@ -11,15 +11,14 @@ This document is a brief primer on using Go templates.">
 <meta property="og:description" content="Hugo uses the excellent Go html/template library for its template engine. It is an extremely lightweight engine that provides a very small amount of logic. In our experience that it is just the right amount of logic to be able to create a good static website. If you have used other template systems from different languages or frameworks you will find a lot of similarities in Go templates.
 This document is a brief primer on using Go templates." />
 <meta property="og:type" content="article" />
-<meta property="og:url" content="http://example.org/posts/goisforlovers/" /><meta property="article:section" content="posts" />
-<meta property="article:published_time" content="2014-04-02T00:00:00&#43;00:00" />
-<meta property="article:modified_time" content="2014-04-02T00:00:00&#43;00:00" />
-
-<title>(Hu)go Template Primer | My New Hugo Site</title>
+<meta property="og:url" content="http://sing-box.info/posts/goisforlovers/" /><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2014-04-02T00:00:00+00:00" />
+<meta property="article:modified_time" content="2014-04-02T00:00:00+00:00" />
+<title>(Hu)go Template Primer | sing-box</title>
 <link rel="manifest" href="/manifest.json">
 <link rel="icon" href="/favicon.png" type="image/x-icon">
 <link rel="stylesheet" href="/book.min.5ac6c2989f0943405962be6800b442aef429ef26ade26545ecf0617a21d1197a.css" integrity="sha256-WsbCmJ8JQ0BZYr5oALRCrvQp7yat4mVF7PBheiHRGXo=">
-<script defer src="/en.search.min.cdaecf323109216086fdc4fda28c285e8392cfa9ded599f177c413be210dc9bd.js" integrity="sha256-za7PMjEJIWCG/cT9oowoXoOSz6ne1Znxd8QTviENyb0="></script>
+<script defer src="/en.search.min.1193bc0880663832196ee6abdadd82556f0e19d6cd8f22007dff32d9b596f112.js" integrity="sha256-EZO8CIBmODIZbuar2t2CVW8OGdbNjyIAff8y2bWW8RI="></script>
 <!--
 Made with Book Theme
 https://github.com/alex-shpak/hugo-book
@@ -37,7 +36,7 @@ https://github.com/alex-shpak/hugo-book
         
   <nav>
 <h2 class="book-brand">
-  <a href="/"><span>My New Hugo Site</span>
+  <a href="/"><span>sing-box</span>
   </a>
 </h2>
 
@@ -72,7 +71,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/example/" class="">Example Site</a>
+    <a href="http://sing-box.info/docs/example/" class="">Example Site</a>
   
 
           
@@ -85,7 +84,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/example/table-of-contents/" class="">Table of Contents</a>
+    <a href="http://sing-box.info/docs/example/table-of-contents/" class="">Table of Contents</a>
   
 
           
@@ -98,7 +97,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/example/table-of-contents/with-toc/" class="">With ToC</a>
+    <a href="http://sing-box.info/docs/example/table-of-contents/with-toc/" class="">With ToC</a>
   
 
         </li>
@@ -111,7 +110,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/example/table-of-contents/without-toc/" class="">Without ToC</a>
+    <a href="http://sing-box.info/docs/example/table-of-contents/without-toc/" class="">Without ToC</a>
   
 
         </li>
@@ -145,7 +144,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/example/collapsed/3rd-level/" class="">3rd Level</a>
+    <a href="http://sing-box.info/docs/example/collapsed/3rd-level/" class="">3rd Level</a>
   
 
           
@@ -158,7 +157,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/example/collapsed/3rd-level/4th-level/" class="">4th Level</a>
+    <a href="http://sing-box.info/docs/example/collapsed/3rd-level/4th-level/" class="">4th Level</a>
   
 
         </li>
@@ -199,7 +198,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/shortcodes/buttons/" class="">Buttons</a>
+    <a href="http://sing-box.info/docs/shortcodes/buttons/" class="">Buttons</a>
   
 
         </li>
@@ -212,7 +211,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/shortcodes/columns/" class="">Columns</a>
+    <a href="http://sing-box.info/docs/shortcodes/columns/" class="">Columns</a>
   
 
         </li>
@@ -225,7 +224,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/shortcodes/details/" class="">Details</a>
+    <a href="http://sing-box.info/docs/shortcodes/details/" class="">Details</a>
   
 
         </li>
@@ -238,7 +237,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/shortcodes/expand/" class="">Expand</a>
+    <a href="http://sing-box.info/docs/shortcodes/expand/" class="">Expand</a>
   
 
         </li>
@@ -251,7 +250,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/shortcodes/hints/" class="">Hints</a>
+    <a href="http://sing-box.info/docs/shortcodes/hints/" class="">Hints</a>
   
 
         </li>
@@ -264,7 +263,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/shortcodes/katex/" class="">Katex</a>
+    <a href="http://sing-box.info/docs/shortcodes/katex/" class="">Katex</a>
   
 
         </li>
@@ -277,7 +276,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/shortcodes/mermaid/" class="">Mermaid</a>
+    <a href="http://sing-box.info/docs/shortcodes/mermaid/" class="">Mermaid</a>
   
 
         </li>
@@ -292,7 +291,7 @@ https://github.com/alex-shpak/hugo-book
   
     <input type="checkbox" id="section-d3fc1bf6d66cd84b896a0af9f40cb1d5" class="toggle"  />
     <label for="section-d3fc1bf6d66cd84b896a0af9f40cb1d5" class="flex justify-between">
-      <a href="http://example.org/docs/shortcodes/section/" class="">Section</a>
+      <a href="http://sing-box.info/docs/shortcodes/section/" class="">Section</a>
     </label>
   
 
@@ -306,7 +305,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/shortcodes/section/page1/" class="">Page1</a>
+    <a href="http://sing-box.info/docs/shortcodes/section/page1/" class="">Page1</a>
   
 
         </li>
@@ -319,7 +318,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/shortcodes/section/page2/" class="">Page2</a>
+    <a href="http://sing-box.info/docs/shortcodes/section/page2/" class="">Page2</a>
   
 
         </li>
@@ -337,7 +336,7 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="http://example.org/docs/shortcodes/tabs/" class="">Tabs</a>
+    <a href="http://sing-box.info/docs/shortcodes/tabs/" class="">Tabs</a>
   
 
         </li>
@@ -381,7 +380,7 @@ https://github.com/alex-shpak/hugo-book
 
 
 
-  <script>(function(){var a=document.querySelector("aside.book-menu nav");addEventListener("beforeunload",function(b){localStorage.setItem("menu.scrollTop",a.scrollTop)}),a.scrollTop=localStorage.getItem("menu.scrollTop")})()</script>
+  <script>(function(){var e=document.querySelector("aside.book-menu nav");addEventListener("beforeunload",function(){localStorage.setItem("menu.scrollTop",e.scrollTop)}),e.scrollTop=localStorage.getItem("menu.scrollTop")})()</script>
 
 
  
@@ -693,12 +692,12 @@ benefit from having the table of contents provided. Sometimes the TOC just
 doesn&rsquo;t make a lot of sense. We&rsquo;ve defined a variable in our front matter
 of some pages to turn off the TOC from being displayed.</p>
 <p>Here is the example front matter:</p>
-<pre><code>---
-title: &quot;Permalinks&quot;
-date: &quot;2013-11-18&quot;
+<pre tabindex="0"><code>---
+title: &#34;Permalinks&#34;
+date: &#34;2013-11-18&#34;
 aliases:
-  - &quot;/doc/permalinks/&quot;
-groups: [&quot;extras&quot;]
+  - &#34;/doc/permalinks/&#34;
+groups: [&#34;extras&#34;]
 groups_weight: 30
 notoc: true
 ---
@@ -716,32 +715,32 @@ notoc: true
 <p>In your top-level configuration file (eg, <code>config.yaml</code>) you can define site
 parameters, which are values which will be available to you in chrome.</p>
 <p>For instance, you might declare:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-yaml" data-lang="yaml"><span style="color:#f92672">params</span>:
-  <span style="color:#f92672">CopyrightHTML</span>: <span style="color:#e6db74">&#34;Copyright &amp;#xA9; 2013 John Doe. All Rights Reserved.&#34;</span>
-  <span style="color:#f92672">TwitterUser</span>: <span style="color:#e6db74">&#34;spf13&#34;</span>
-  <span style="color:#f92672">SidebarRecentLimit</span>: <span style="color:#ae81ff">5</span>
-</code></pre></div><p>Within a footer layout, you might then declare a <code>&lt;footer&gt;</code> which is only
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">params</span>:
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">CopyrightHTML</span>: <span style="color:#e6db74">&#34;Copyright &amp;#xA9; 2013 John Doe. All Rights Reserved.&#34;</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">TwitterUser</span>: <span style="color:#e6db74">&#34;spf13&#34;</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">SidebarRecentLimit</span>: <span style="color:#ae81ff">5</span>
+</span></span></code></pre></div><p>Within a footer layout, you might then declare a <code>&lt;footer&gt;</code> which is only
 provided if the <code>CopyrightHTML</code> parameter is provided, and if it is given,
 you would declare it to be HTML-safe, so that the HTML entity is not escaped
 again.  This would let you easily update just your top-level config file each
 January 1st, instead of hunting through your templates.</p>
-<pre><code>{{if .Site.Params.CopyrightHTML}}&lt;footer&gt;
-&lt;div class=&quot;text-center&quot;&gt;{{.Site.Params.CopyrightHTML | safeHtml}}&lt;/div&gt;
+<pre tabindex="0"><code>{{if .Site.Params.CopyrightHTML}}&lt;footer&gt;
+&lt;div class=&#34;text-center&#34;&gt;{{.Site.Params.CopyrightHTML | safeHtml}}&lt;/div&gt;
 &lt;/footer&gt;{{end}}
 </code></pre><p>An alternative way of writing the &ldquo;if&rdquo; and then referencing the same value
 is to use &ldquo;with&rdquo; instead. With rebinds the context <code>.</code> within its scope,
 and skips the block if the variable is absent:</p>
-<pre><code>{{with .Site.Params.TwitterUser}}&lt;span class=&quot;twitter&quot;&gt;
-&lt;a href=&quot;https://twitter.com/{{.}}&quot; rel=&quot;author&quot;&gt;
-&lt;img src=&quot;/images/twitter.png&quot; width=&quot;48&quot; height=&quot;48&quot; title=&quot;Twitter: {{.}}&quot;
- alt=&quot;Twitter&quot;&gt;&lt;/a&gt;
+<pre tabindex="0"><code>{{with .Site.Params.TwitterUser}}&lt;span class=&#34;twitter&#34;&gt;
+&lt;a href=&#34;https://twitter.com/{{.}}&#34; rel=&#34;author&#34;&gt;
+&lt;img src=&#34;/images/twitter.png&#34; width=&#34;48&#34; height=&#34;48&#34; title=&#34;Twitter: {{.}}&#34;
+ alt=&#34;Twitter&#34;&gt;&lt;/a&gt;
 &lt;/span&gt;{{end}}
 </code></pre><p>Finally, if you want to pull &ldquo;magic constants&rdquo; out of your layouts, you can do
 so, such as in this example:</p>
-<pre><code>&lt;nav class=&quot;recent&quot;&gt;
+<pre tabindex="0"><code>&lt;nav class=&#34;recent&#34;&gt;
   &lt;h1&gt;Recent Posts&lt;/h1&gt;
   &lt;ul&gt;{{range first .Site.Params.SidebarRecentLimit .Site.Recent}}
-    &lt;li&gt;&lt;a href=&quot;{{.RelPermalink}}&quot;&gt;{{.Title}}&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&#34;{{.RelPermalink}}&#34;&gt;{{.Title}}&lt;/a&gt;&lt;/li&gt;
   {{end}}&lt;/ul&gt;
 &lt;/nav&gt;
 </code></pre></article>

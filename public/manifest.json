@@ -1,6 +1,6 @@
 {
-  "name": "My New Hugo Site",
-  "short_name": "My New Hugo Site",
+  "name": "sing-box",
+  "short_name": "sing-box",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

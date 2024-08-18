@@ -2,94 +2,111 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://example.org/docs/example/</loc>
+    <loc>http://sing-box.info/docs/example/</loc>
   </url><url>
-    <loc>http://example.org/docs/example/table-of-contents/with-toc/</loc>
+    <loc>http://sing-box.info/docs/example/table-of-contents/with-toc/</loc>
   </url><url>
-    <loc>http://example.org/docs/example/table-of-contents/without-toc/</loc>
+    <loc>http://sing-box.info/docs/example/table-of-contents/without-toc/</loc>
   </url><url>
-    <loc>http://example.org/posts/creating-a-new-theme/</loc>
+    <loc>http://sing-box.info/posts/creating-a-new-theme/</loc>
     <lastmod>2014-09-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/posts/migrate-from-jekyll/</loc>
+    <loc>http://sing-box.info/posts/migrate-from-jekyll/</loc>
     <lastmod>2014-03-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/docs/example/table-of-contents/</loc>
+    <loc>http://sing-box.info/docs/example/table-of-contents/</loc>
   </url><url>
-    <loc>http://example.org/docs/example/collapsed/</loc>
+    <loc>http://sing-box.info/docs/example/collapsed/</loc>
   </url><url>
-    <loc>http://example.org/posts/</loc>
-    <lastmod>2014-09-28T00:00:00+00:00</lastmod>
+    <loc>http://sing-box.info/posts/</loc>
+    <lastmod>2023-04-24T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/</loc>
-    <lastmod>2014-09-28T00:00:00+00:00</lastmod>
+    <loc>http://sing-box.info/categories/</loc>
+    <lastmod>2023-04-24T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/posts/goisforlovers/</loc>
+    <loc>http://sing-box.info/</loc>
+    <lastmod>2023-04-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://sing-box.info/tags/</loc>
+    <lastmod>2023-04-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://sing-box.info/tags/%E6%89%8B%E6%9C%BA/</loc>
+    <lastmod>2023-04-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://sing-box.info/categories/%E7%94%B5%E5%99%A8/</loc>
+    <lastmod>2023-04-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://sing-box.info/tags/%E8%8D%A3%E8%80%80/</loc>
+    <lastmod>2023-04-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://sing-box.info/tags/%E8%8D%A3%E8%80%80%E6%89%8B%E6%9C%BA/</loc>
+    <lastmod>2023-04-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://sing-box.info/posts/%E8%8D%A3%E8%80%80%E6%89%8B%E6%9C%BA%E6%80%8E%E4%B9%88%E6%A0%B7%E5%93%AA%E4%BA%9B%E5%9E%8B%E5%8F%B7%E5%A5%BD%E7%94%A8/</loc>
+    <lastmod>2023-04-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://sing-box.info/posts/goisforlovers/</loc>
     <lastmod>2014-04-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/categories/</loc>
+    <loc>http://sing-box.info/tags/development/</loc>
     <lastmod>2014-04-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/categories/development/</loc>
+    <loc>http://sing-box.info/categories/development/</loc>
     <lastmod>2014-04-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/tags/development/</loc>
+    <loc>http://sing-box.info/posts/hugoisforlovers/</loc>
     <lastmod>2014-04-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/posts/hugoisforlovers/</loc>
+    <loc>http://sing-box.info/tags/go/</loc>
     <lastmod>2014-04-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/tags/go/</loc>
+    <loc>http://sing-box.info/tags/golang/</loc>
     <lastmod>2014-04-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/tags/golang/</loc>
+    <loc>http://sing-box.info/categories/golang/</loc>
     <lastmod>2014-04-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/categories/golang/</loc>
+    <loc>http://sing-box.info/tags/hugo/</loc>
     <lastmod>2014-04-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/tags/hugo/</loc>
+    <loc>http://sing-box.info/tags/templates/</loc>
     <lastmod>2014-04-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/tags/</loc>
+    <loc>http://sing-box.info/tags/themes/</loc>
     <lastmod>2014-04-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://example.org/tags/templates/</loc>
-    <lastmod>2014-04-02T00:00:00+00:00</lastmod>
+    <loc>http://sing-box.info/docs/example/collapsed/3rd-level/4th-level/</loc>
   </url><url>
-    <loc>http://example.org/tags/themes/</loc>
-    <lastmod>2014-04-02T00:00:00+00:00</lastmod>
+    <loc>http://sing-box.info/docs/example/collapsed/3rd-level/</loc>
   </url><url>
-    <loc>http://example.org/docs/example/collapsed/3rd-level/4th-level/</loc>
+    <loc>http://sing-box.info/docs/example/hidden/</loc>
   </url><url>
-    <loc>http://example.org/docs/example/collapsed/3rd-level/</loc>
+    <loc>http://sing-box.info/docs/shortcodes/</loc>
   </url><url>
-    <loc>http://example.org/docs/example/hidden/</loc>
+    <loc>http://sing-box.info/docs/shortcodes/buttons/</loc>
   </url><url>
-    <loc>http://example.org/docs/shortcodes/</loc>
+    <loc>http://sing-box.info/docs/shortcodes/columns/</loc>
   </url><url>
-    <loc>http://example.org/docs/shortcodes/buttons/</loc>
+    <loc>http://sing-box.info/docs/shortcodes/details/</loc>
   </url><url>
-    <loc>http://example.org/docs/shortcodes/columns/</loc>
+    <loc>http://sing-box.info/docs/shortcodes/expand/</loc>
   </url><url>
-    <loc>http://example.org/docs/shortcodes/details/</loc>
+    <loc>http://sing-box.info/docs/shortcodes/hints/</loc>
   </url><url>
-    <loc>http://example.org/docs/shortcodes/expand/</loc>
+    <loc>http://sing-box.info/docs/shortcodes/katex/</loc>
   </url><url>
-    <loc>http://example.org/docs/shortcodes/hints/</loc>
+    <loc>http://sing-box.info/docs/shortcodes/mermaid/</loc>
   </url><url>
-    <loc>http://example.org/docs/shortcodes/katex/</loc>
+    <loc>http://sing-box.info/docs/shortcodes/section/</loc>
   </url><url>
-    <loc>http://example.org/docs/shortcodes/mermaid/</loc>
+    <loc>http://sing-box.info/docs/shortcodes/section/page1/</loc>
   </url><url>
-    <loc>http://example.org/docs/shortcodes/section/</loc>
+    <loc>http://sing-box.info/docs/shortcodes/section/page2/</loc>
   </url><url>
-    <loc>http://example.org/docs/shortcodes/section/page1/</loc>
+    <loc>http://sing-box.info/docs/shortcodes/tabs/</loc>
   </url><url>
-    <loc>http://example.org/docs/shortcodes/section/page2/</loc>
+    <loc>http://sing-box.info/docs/</loc>
   </url><url>
-    <loc>http://example.org/docs/shortcodes/tabs/</loc>
-  </url><url>
-    <loc>http://example.org/docs/</loc>
+    <loc>http://sing-box.info/content.zh/</loc>
   </url>
 </urlset>

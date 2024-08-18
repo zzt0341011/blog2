@@ -1,6 +1,16 @@
 hugo  108版本，主题2021版本
 其他框架：mkdocs、gitbook
 1、先创建ssh密钥
+配置用户名和邮箱，先git init
+git config user.name "new_username"
+git config user.email "new_email@example.com"
+创建密钥
+ssh-keygen -t rsa -C "your_email@example.com"
+密钥添加到ssh-agent
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_rsa
+cat文件将公钥添加到github
+
 2、再创建仓库
 git init
 先提交本地仓库
@@ -13,3 +23,6 @@ git push -u origin main
 
 更新博客
 
+git add .
+git commit -m "add github项目名字"
+git push -u origin main
