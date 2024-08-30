@@ -1,41 +1,42 @@
 ---
-title: Introduction
+title: sing-box 跨平台代理工具
 type: docs
 ---
 
-# Acerbo datus maxime
+## sing-box介绍
 
-{{ columns }}
-## Astris ipse furtiva
+[sing-box](https://github.com/SagerNet/sing-box)是一款开源代理软件，它可以借助于服务器改变你访问互联网的ip地址，比如，你的所在的国家不支持[chatgpt](https://chatgpt.com/)，你就可以借助这款软件，sing-box软件类似于v2rayN、clash for window、clash.meta、hiddify、v2box、shadorocket、karing、suige、stash等，但是它有很多新的特性。比如它在苹果软件商店是免费下载的，不需要付费下载，**sing-box**支持的协议有很多，比如shadowrockets、vmess、vless、reality、trogan、hysteria2等协议。
 
-Est in vagis et Pittheus tu arge accipiter regia iram vocatur nurus. Omnes ut
-olivae sensit **arma sorori** deducit, inesset **crudus**, ego vetuere aliis,
-modo arsit? Utinam rapta fiducia valuere litora _adicit cursu_, ad facies
+## sing-box支持哪些平台？
 
-<--->
-
-## Suis quot vota
-
-Ea _furtique_ risere fratres edidit terrae magis. Colla tam mihi tenebat:
-miseram excita suadent es pecudes iam. Concilio _quam_ velatus posset ait quod
-nunc! Fragosis suae dextra geruntur functus vulgata.
-{{ /columns }}
+[sing-box](https://sing-box.sagernet.org/) 是免费跨平台代理软件（The universal proxy platform），客户端支持 Windows、Mac、Android、iOS 、liunx、 Apple TV 等平台上使用。
 
 
-## Tempora nisi nunc
+## sing-box下载地址
 
-Lorem **markdownum** emicat gestu. Cannis sol pressit ducta. **Est** Idaei,
-tremens ausim se tutaeque, illi ulnis hausit, sed, lumina cutem. Quae avis
-sequens!
 
-    var panel = ram_design;
-    if (backup + system) {
-        file.readPoint = network_native;
-        sidebar_engine_device(cell_tftp_raster,
-                dual_login_paper.adf_vci.application_reader_design(
-                graphicsNvramCdma, lpi_footer_snmp, integer_model));
-    }
+| 序  号 | 平  台 | 软件名称 | 下载地址 | 软件内核 |
+|---|---|---|---|---|
+| 1 | 安 卓 | 内容3 | 点击下载 | sing-box |
+| 2 | windows | nekory-3.26 | [点击下载](https://sing-box.info/soft/nekoray-3.26-2023-12-09-windows64.zip) | sing-box |
+| 3 | 苹 果 | 内容3 | 点击下载  | sing-box |
+| 4 | 安 卓 | 内容3 | 点击下载 | sing-box |
+| 5 | windows | 内容3 | 点击下载 | sing-box |
 
-## Locis suis novi cum suoque decidit eadem
 
-Idmoniae ripis, at aves, ali missa adest, ut _et autem_, et ab?
+
+- 1000个免费sing-box节点分享、长期更新
+- 安卓sing-box使用方法
+- windows版sing-box使用方法
+- 苹果电脑sing-box使用方法
+
+
+
+
+
+
+
+
+
+
+
