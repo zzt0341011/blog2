@@ -18,7 +18,7 @@ type: docs
 | 序  号 | 平  台 | 软件名称 | 下载地址 | 软件内核 |
 |---|---|---|---|---|
 | 1 | 安 卓 | 内容3 | 点击下载 | sing-box |
-| 2 | windows | nekory-3.26 | [点击下载](https://sing-box.info/soft/nekoray-3.26-2023-12-09-windows64.zip) | sing-box |
+| 2 | windows | nekory-3.26 | [点击下载](https://u.pcloud.link/publink/show?code=XZ1mMO0ZeMqQNFwMHuJ8G4A79pebSJ5mag4k) | sing-box |
 | 3 | 苹 果 | 内容3 | 点击下载  | sing-box |
 | 4 | 安 卓 | 内容3 | 点击下载 | sing-box |
 | 5 | windows | 内容3 | 点击下载 | sing-box |
