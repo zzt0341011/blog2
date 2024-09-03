@@ -54,10 +54,10 @@ vless://6c534179-2478-49a6-b888-e2758acd940c@85.198.8.83:443?security=none&encry
 vmess://eyJhZGQiOiJibXcuZGFyZ2FoLnh5eiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiMzU4YmUyMTIyYTNjMTVhNy4zNThiZTIxMjJhM2MxNWE3LjM1OGJlMjEyMmEzYzE1YTcuMzU4YmUyMTIyYTNjMTVhNy5maS1kYXJnYWguT0ZGZGFSU2FkLmlSLiIsImlkIjoiYjFmZWNhYzUtMGViMC00NDBjLWJhOWItYTkzN2IzNDg4MWQ2IiwibmV0Ijoid3MiLCJwYXRoIjoiXC9uYXZpZ2F0ZT9lZD0xMDI0IiwicG9ydCI6IjgwIiwicHMiOiJcdWQ4M2NcdWRkZWJcdWQ4M2NcdWRkZWVbb3BlbnByb3h5bGlzdC5jb21dIHZtZXNzLUZJIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
 ```
 
-##  [点击首页](https://sing-box.info/)下载软件
+##  [点击首页下载sing-box客户端](https://sing-box.info/)
 
-##  免费节点，win版使用方法--nekoray 3.26
+##  windows版**sing-box客户端**使用方法--nekoray 3.26
 
-##  免费节点，安卓版使用方法--nekobox 1.31
+##  安卓版sing-box客户端使用方法--nekobox 1.31
 
 ##  30元节点，安全稳定，无线流量

@@ -18,15 +18,20 @@ type: docs
 | 序  号 | 平  台 | 软件名称 | 下载地址 | 软件内核 |
 |---|---|---|---|---|
 | 1 | 安 卓 | NB4A-1.3.1 | [点击下载](https://sing-box.info/soft/NB4A-1.3.1-armeabi-v7a.apk) | sing-box |
-| 2 | windows | nekory-3.26 | [点击下载](https://u.pcloud.link/publink/show?code=XZ1mMO0ZeMqQNFwMHuJ8G4A79pebSJ5mag4k) | sing-box |
+| 2 | windows | nekoray-3.26 | [点击下载](https://u.pcloud.link/publink/show?code=XZ1mMO0ZeMqQNFwMHuJ8G4A79pebSJ5mag4k) | sing-box |
 | 3 | ios | sing-box | [点击下载](https://apps.apple.com/by/app/sing-box/id6451272673)  | sing-box |
-| 4 | windows | GUI.for.SingBox | [点击下载](https://sing-box.info/soft/GUI.for.SingBox-windows-amd64.zip) | sing-box |
+| 4 | windows | [GUI.for.SingBox](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/gui.for.singbox%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/) | [点击下载](https://sing-box.info/soft/GUI.for.SingBox-windows-amd64.zip) | sing-box |
 
 
 
-- 1000个免费sing-box节点分享、长期更新
+- 免费sing-box节点分享、长期更新
+
 - 安卓sing-box使用方法
-- windows版sing-box使用方法
+
+- windows版sing-box使用方法--gui.for.singbox
+
+- windows版sing-box使用方法--nekoray
+
 - 苹果电脑sing-box使用方法
 
 
