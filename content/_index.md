@@ -24,13 +24,13 @@ type: docs
 
 
 
-- 免费sing-box节点分享、长期更新
+- [免费sing-box节点分享、长期更新](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B99%E6%9C%882%E6%97%A5%E6%9B%B4%E6%96%B0/)
 
 - 安卓sing-box使用方法
 
-- windows版sing-box使用方法--gui.for.singbox
+- [windows版sing-box使用方法--gui.for.singbox](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/gui.for.singbox%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
 
-- windows版sing-box使用方法--nekoray
+- [windows版sing-box使用方法--nekoray](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/)
 
 - 苹果电脑sing-box使用方法
 
