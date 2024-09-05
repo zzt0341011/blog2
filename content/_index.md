@@ -24,9 +24,9 @@ type: docs
 
 
 
-- [免费sing-box节点分享、长期更新](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B99%E6%9C%882%E6%97%A5%E6%9B%B4%E6%96%B0/)
+- [免费sing-box节点分享、长期更新](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
 
-- 安卓版sing-box使用方法
+- [安卓版sing-box使用方法](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
 
 - [windows版sing-box使用方法--gui.for.singbox](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/gui.for.singbox%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
 

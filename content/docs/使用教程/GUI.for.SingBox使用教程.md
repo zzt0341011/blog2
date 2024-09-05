@@ -36,8 +36,10 @@
 
 ###  [点击首页下载软件](https://sing-box.info/)
 
-###  [免费节点sing-box节点，长期更新](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B99%E6%9C%882%E6%97%A5%E6%9B%B4%E6%96%B0/)
+###  [免费节点sing-box节点，长期更新](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
 
-###  sing-box客户端，安卓版使用方法--nekobox 1.31
+###  [sing-box客户端，安卓版使用方法--nekobox 1.31](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
+
+###  - [windows版sing-box使用方法--nekoray](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/)
 
 ###  30元节点，安全稳定，无限流量

@@ -104,6 +104,6 @@ trojan://9bb27128-e6d2-4cac-bbd3-beb46c4417f8@hk03.trojanyyds.xyz:443?security=t
 
 ##  [windows版**sing-box客户端**使用方法--nekoray 3.26](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/)
 
-##  安卓版sing-box客户端使用方法--nekobox 1.31
+##  [安卓版sing-box客户端使用方法--nekobox 1.31](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
 
 ##  30元节点，安全稳定，无线流量
