@@ -1,4 +1,45 @@
 baseURL = "http://sing-box.info/"
-languageCode = "zh-cn"
+
 title = "sing-box"
 theme = "hugo-book"
+# Book configuration
+disablePathToLower = true
+enableGitInfo = true
+
+# Needed for mermaid/katex shortcodes
+[markup]
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.tableOfContents]
+  startLevel = 1
+
+# Multi-lingual mode config
+# There are different options to translate files
+# See https://gohugo.io/content-management/multilingual/#translation-by-filename
+# And https://gohugo.io/content-management/multilingual/#translation-by-content-directory
+[languages]
+[languages.zh]
+  languageName = 'Chinese'
+  contentDir = 'content.zh'
+  weight = 1
+
+[languages.en]
+  languageName = 'English'
+  contentDir = 'content.en'
+  weight = 3
+
+[languages.ru]
+  languageName = 'Russian'
+  contentDir = 'content.ru'
+  weight = 2
+
+
+
+[menu]
+# [[menu.before]]
+[[menu.after]]
+  name = "稳定节点，1年60元"
+  url = "https://bnb.lat/buy/3"
+  weight = 20
+

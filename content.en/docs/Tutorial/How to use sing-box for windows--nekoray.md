@@ -1,0 +1,3 @@
+## How to use sing-box for windows--nekoray
+
+[Nekoray](https://github.com/MatsuriDayo/nekoray) is a network proxy software based on sing-box core and xray core. It has window client and linux client. It is easy to use, feature-rich, cross-platform, and does not take up memory. Therefore, it supports many protocols, including shadowrockets, sing-box, vmess, [vless](https://xtls.github.io/en/config/outbounds/vless.html), reality, trojan, [hysteria2](https://v2.hysteria.network/), WireGuard, Trojan, Trojan-Go, NaïveProxy and other protocols.
