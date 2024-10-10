@@ -42,7 +42,7 @@ vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&
 
 - Click on the program menu, select System Proxy, and then click to enable the system proxy
 
-![sing-box-xinxi](https://sing-box.info/img/nekobox-en-0006.png)
+![sing-box-xinxi](https://sing-box.info/img/nekobox-en-0007.png)
 
 - Right-click on the node and select "Start."
 
