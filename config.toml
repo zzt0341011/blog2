@@ -39,7 +39,14 @@ enableGitInfo = true
 [menu]
 # [[menu.before]]
 [[menu.after]]
-  name = "稳定节点，1年60元"
-  url = "https://bnb.lat/buy/3"
+  name = "Node for $10 USDT per year"
+  url = "https://bnb.lat/buy/1"
   weight = 20
+[params]
+# 黑暗模式
+  BookTheme = 'dark'
+# 留言板
+  BookComments = true
+# 翻译
+  BookTranslatedOnly = true
 
