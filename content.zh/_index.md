@@ -1,5 +1,5 @@
 ---
-title: sing-box 跨平台代理工具
+title: sing-box gui客户端教程
 type: docs
 ---
 
