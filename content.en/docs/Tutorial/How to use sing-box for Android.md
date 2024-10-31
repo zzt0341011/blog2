@@ -29,4 +29,4 @@
 ![nekobox-en-001.png](https://sing-box.info/img/nekobox-en-004.png)
 
 
-- [$10 for 100GB of high-speed data, no time limit](https://bnb.lat/buy/1)
+- [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)

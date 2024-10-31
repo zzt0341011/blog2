@@ -73,4 +73,4 @@ vless://cefffd1d-cc58-4560-b4d1-44f1af528f30@151.101.130.133:443?encryption=none
 - Click on the homepage to download sing-box client
 - How to use the windows version of sing-box client - nekoray
 - How to use the Android version of sing-box client--nekobox
-- 1 year for $10, unlimited data, [click to buy](https://bnb.lat/buy/1)
+- [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)

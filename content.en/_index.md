@@ -26,16 +26,16 @@ type: docs
 
 
 
-- [Free Sing-Box Network Nodes](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
+- [Free Sing-Box Network Nodes](https://sing-box.info/docs/Tutorial/Free-sing-box-node-sharing-long-term-updates/)
 
-- [Download and Use Sing-Box GUI on Android Devices](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
+- [Download and Use Sing-Box GUI on Android Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-Android/)
 
-- [Download and Use Sing-Box GUI on windows Devices--gui.for.singbox](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/gui.for.singbox%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
+- [Download and Use Sing-Box GUI on windows Devices--gui.for.singbox](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-windows-gui.for.singbox/)
 
-- [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/)
+- [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
 
-- Download and Use Sing-Box GUI on windows Devices
-- [High-Speed Sing-Box Node, Only $10 per Year](https://bnb.lat/buy/1)
+- Download and Use Sing-Box GUI on MAC Devices
+- [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)
 
 
 
