@@ -39,7 +39,7 @@ enableGitInfo = true
 [menu]
 # [[menu.before]]
 [[menu.after]]
-  name = "Node for $10 USDT per year"
+  name = "Node for $5 USDT per year"
   url = "https://bnb.lat/buy/1"
   weight = 20
 [params]

@@ -19,10 +19,10 @@ type: docs
 
 | NO. | platform | software | Download | Kernel |
 |---|---|---|---|---|
-| 1 | Android | [nekobox](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/) | [Click to download](https://sing-box.info/soft/NB4A-1.3.1-armeabi-v7a.apk) | sing-box |
-| 2 | windows | [nekoray-3.26](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/) | [Click to download](https://u.pcloud.link/publink/show?code=XZ1mMO0ZeMqQNFwMHuJ8G4A79pebSJ5mag4k) | sing-box |
+| 1 | Android | [nekobox](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-Android/) | [Click to download](https://sing-box.info/soft/NB4A-1.3.1-armeabi-v7a.apk) | sing-box |
+| 2 | windows | [nekoray-3.26](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/) | [Click to download](https://u.pcloud.link/publink/show?code=XZ1mMO0ZeMqQNFwMHuJ8G4A79pebSJ5mag4k) | sing-box |
 | 3 | ios | [sing-box VT](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/) | [Click to download](https://apps.apple.com/us/app/sing-box-vt/id6673731168)  | sing-box |
-| 4 | windows | [GUI.for.SingBox](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/gui.for.singbox%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/) | [Click to download](https://sing-box.info/soft/GUI.for.SingBox-windows-amd64.zip) | sing-box |
+| 4 | windows | [GUI.for.SingBox](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-windows-gui.for.singbox/) | [Click to download](https://sing-box.info/soft/GUI.for.SingBox-windows-amd64.zip) | sing-box |
 
 
 
@@ -34,7 +34,7 @@ type: docs
 
 - [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
 
-- Download and Use Sing-Box GUI on MAC Devices
+- [Download and Use Sing-Box GUI on MAC Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/)
 - [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)
 
 
