@@ -29,4 +29,12 @@
 ![nekobox-en-001.png](https://sing-box.info/img/nekobox-en-004.png)
 
 
+- [Free Sing-Box Network Nodes](https://sing-box.info/docs/Tutorial/Free-sing-box-node-sharing-long-term-updates/)
+
+
+- [Download and Use Sing-Box GUI on windows Devices--gui.for.singbox](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-windows-gui.for.singbox/)
+
+- [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
+
+- [Download and Use Sing-Box GUI on MAC Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/)
 - [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)

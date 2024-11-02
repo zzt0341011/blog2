@@ -70,7 +70,16 @@ vless://89b3cbba-e6ac-485a-9481-976a0415eab9@151.101.66.132:80?encryption=none&s
 vless://cefffd1d-cc58-4560-b4d1-44f1af528f30@151.101.130.133:443?encryption=none&security=tls&sni=www.Arizona.edu&type=ws&host=uni.fi&path=%2F%3Fed%3D2048#click%20buy%20node%3Ahttps%3A%2F%2Ft.me%2Fyeqke772331
 ```
 
-- Click on the homepage to download sing-box client
+- [Click on the homepage to download sing-box client](https://sing-box.info)
 - How to use the windows version of sing-box client - nekoray
 - How to use the Android version of sing-box client--nekobox
+
+
+- [Download and Use Sing-Box GUI on Android Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-Android/)
+
+- [Download and Use Sing-Box GUI on windows Devices--gui.for.singbox](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-windows-gui.for.singbox/)
+
+- [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
+
+- [Download and Use Sing-Box GUI on MAC Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/)
 - [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)

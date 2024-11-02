@@ -49,9 +49,15 @@ vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&
 
 ![sing-box-xinxi](https://sing-box.info/img/nekobox-en-0006.png)
 
-## [Click here to get more free nodes](https://sing-box.info/docs/Tutorial/Free-sing-box-node-sharing-long-term-updates/)
+- [Free Sing-Box Network Nodes](https://sing-box.info/docs/Tutorial/Free-sing-box-node-sharing-long-term-updates/)
 
-## [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)
+- [Download and Use Sing-Box GUI on Android Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-Android/)
+
+- [Download and Use Sing-Box GUI on windows Devices--gui.for.singbox](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-windows-gui.for.singbox/)
+
+
+- [Download and Use Sing-Box GUI on MAC Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/)
+- [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)
 
 
 

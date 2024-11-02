@@ -39,6 +39,15 @@ vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&
 
 - If you prefer not to use the version, there are other software options available, such as Stash, [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), [v2box](https://v2box.pro/), and [Karing](https://apps.apple.com/us/app/karing/id6472431552)
 - I recommend the following relatively stable VPN providers: [Magic World](https://www.mojie.me/#/register?code=BpCuERz0), [Baby Cloud](https://bby010.com/#/register?code=8xTTMr2f), and [Mars Alliance](https://hxlm.org/#/register?code=urPAR3Sp).
+- [Free Sing-Box Network Nodes](https://sing-box.info/docs/Tutorial/Free-sing-box-node-sharing-long-term-updates/)
+
+- [Download and Use Sing-Box GUI on Android Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-Android/)
+
+- [Download and Use Sing-Box GUI on windows Devices--gui.for.singbox](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-windows-gui.for.singbox/)
+
+- [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
+
+- [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)
 
 
 

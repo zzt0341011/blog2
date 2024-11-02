@@ -26,5 +26,14 @@ https://bjly.mene.lol:5269/hui/D^Y^WiB0V.D^Y^WiB0V
 ![sing-box-xinxi](https://sing-box.info/img/import-sing-box-node4.png)
 
 
+- [Free Sing-Box Network Nodes](https://sing-box.info/docs/Tutorial/Free-sing-box-node-sharing-long-term-updates/)
+
+- [Download and Use Sing-Box GUI on Android Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-Android/)
+
+
+
+- [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
+
+- [Download and Use Sing-Box GUI on MAC Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/)
 - [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)
 
