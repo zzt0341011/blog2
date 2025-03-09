@@ -1,7 +1,7 @@
 ##  windows版sing-box使用方法--nekoray
 
 [nekoray](https://github.com/MatsuriDayo/nekoray)是基于**sing-box**核心和xray核心的网络代理软件，有window客户端和linux客户端，它容易使用，功能丰富，跨平台，并且不占内存，因此它支持很多的协议，包括shadowrockets、sing-box、vmess、vless、reality、trogan、hysteria2、WireGuard、Trojan、Trojan-Go、NaïveProxy等协议。
-### 第一步、[去首页下载nekoray](https://sing-box.info/)
+### 第一步、[去首页下载nekoray](https://sing-box.info/zh/)
 
 ![客户端nekoray使用1](https://sing-box.info/img/客户端nekoray使用1.png)
 
@@ -36,16 +36,19 @@
 ### 第六步、启用节点
 
 - **sing-box**节点延迟低，一般表示节点速度快
-- 右键点击[sing-box节点](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)，然后点击启用，然后点击右上角的系统代理即可
+- 右键点击[sing-box节点](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)，然后点击启用，然后点击右上角的系统代理即可
 
 ![客户端nekoray使用7](https://sing-box.info/img/客户端nekoray使用7.png)
 
 
 
-###  [点击首页下载软件](https://sing-box.info/)
+- [免费sing-box节点分享、长期更新](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
 
-###  [免费节点sing-box节点，长期更新]()
+- [安卓版sing-box使用方法](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
 
-###  [sing-box客户端，安卓版使用方法--nekobox 1.31](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
+- [windows版sing-box使用方法--gui.for.singbox](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/GUI.for.SingBox%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
 
-###  1年60元，[点击购买](https://bnb.lat/buy/3)，无限流量
+
+
+- [苹果电脑sing-box使用方法](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%A6%82%E4%BD%95%E5%9C%A8iphone%E4%B8%8A%E4%BD%BF%E7%94%A8sing-box/)
+- 1年5USDT，[点击购买](https://bnb.lat/buy/3)，无限流量
