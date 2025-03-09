@@ -8,8 +8,7 @@
 ## Скачать адрес
 
 - [Загрузите Sing-Box VT из Apple Store](https://apps.apple.com/us/app/sing-box-vt/id6673731168)
-- 需要指出的是，中国区没有这个软件，需要[拥有美国苹果id](https://bnb.lat/buy/2)才可以下载
-- Следует отметить, что это программное обеспечение недоступно в Китае, [и для его загрузки вам необходим Apple ID в США.](https://bnb.lat/buy/2)
+- Следует отметить, что это программное обеспечение недоступно в Китае, и для его загрузки вам необходим Apple ID в США.
 
 
 
@@ -37,7 +36,12 @@
 - Если импорт не удался, вы также можете попробовать импортировать следующий код
 
 ```
-vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&fp=chrome&pbk=PhY2XSQxo1fH4JfP48HFn9Guc-cVB6hEuUoi8xhUyV8&sid=b4126fbe&spx=%2F&type=tcp&headerType=none#10g-buy-https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fed%3D2560#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@151.101.0.155:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fed#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fedfp#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@151.101.2.165:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
+vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F%3Fed%3D1080%2Ftelegram%40v2ray%5C_alpha#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
 ```
 
 - Вернитесь на домашнюю страницу и запустите агент
@@ -47,7 +51,7 @@ vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&
 
 
 - Если вам не нравится использовать английскую версию, есть другие варианты программного обеспечения, такие как stash, [shadorocket](https://apps.apple.com/us/app/shadowrocket/id932747118), [v2box](https://v2box.pro/), [karing](https://apps.apple.com/us/app/karing/id6472431552) и т. д.
-- Порекомендуйте относительно стабильные аэропорты：[Демонический мир](https://www.mojie.me/#/register?code=BpCuERz0)、[детское облако](https://bby010.com/#/register?code=8xTTMr2f)、[Марсианский Альянс](https://hxlm.org/#/register?code=urPAR3Sp)
+- Порекомендуйте относительно стабильные аэропорты：[Демонический мир](https://www.mojie.me/#/register?code=BpCuERz0)，Оплата по трафику, неограниченное время
 
 - [Вернитесь на домашнюю страницу и загрузите клиент Sing-Box.](https://sing-box.info/ru/)
 - [Бесплатный обмен узлами Sing-box, длительное обновление](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-%D1%83%D0%B7%D0%B5%D0%BB-Sing-Box-%D0%B4%D0%BE%D0%BB%D0%B3%D0%BE%D1%81%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/)

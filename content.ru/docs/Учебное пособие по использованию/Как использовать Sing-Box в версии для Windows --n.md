@@ -1,12 +1,12 @@
 ##  Как использовать Sing-Box в версии для Windows --nekoray
 
 
-[Nekoray](https://github.com/MatsuriDayo/nekoray) — это программное обеспечение сетевого прокси, основанное на ядре Sing-Box и Xray. Оно имеет клиент Windows и клиент Linux. Его функции аналогичны v2rayN, clash.meta, [v2box](https://v2box.pro),[shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), stash и т. д. Он прост в использовании, многофункциональен, кроссплатформен и не занимает памяти, поэтому поддерживает множество протоколов, включая Shadowrockets, Sing-Box, vmess, vless, Reality, Trogan, Hysteria2, WireGuard, Trojan, Trojan-Go. , NaïveProxy и другие протоколы.
+[Nekoray](https://github.com/MatsuriDayo/nekoray) — это программное обеспечение сетевого прокси, основанное на ядре Sing-Box и Xray. Оно имеет клиент Windows и клиент Linux. Его функции аналогичны v2rayN, clash.meta, [v2box](https://v2box.pro/ru),[shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), [hiddify](https://hiddify.me/ru),stash и т. д. Он прост в использовании, многофункциональен, кроссплатформен и не занимает памяти, поэтому поддерживает множество протоколов, включая Shadowrockets, Sing-Box, vmess, vless, Reality, Trogan, Hysteria2, WireGuard, Trojan, Trojan-Go. , NaïveProxy и другие протоколы.
 
 
 
 
-### [Первый шаг — перейти на домашнюю страницу и скачать некорай.](https://sing-box.info/zh/)
+### [Первый шаг — перейти на домашнюю страницу и скачать некорай.](https://sing-box.info/ru/)
 
 ![Клиент некорай использовать1](https://sing-box.info/img/客户端nekoray使用1.png)
 
@@ -26,7 +26,7 @@
 ###  Шаг 4. Нажмите на сервер и импортируйте узел Sing-Box.
 
 
-- [Откройте бесплатный адрес общего доступа к узлу Sing-Box](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0).
+- [Откройте бесплатный адрес общего доступа к узлу Sing-Box](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-%D1%83%D0%B7%D0%B5%D0%BB-Sing-Box-%D0%B4%D0%BE%D0%BB%D0%B3%D0%BE%D1%81%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/).
 - Скопируйте узел, щелкните сервер и импортируйте узел Single Box из монтажного стола.
 
 ![Клиент некорай использовать5](https://sing-box.info/img/客户端nekoray使用5.png)

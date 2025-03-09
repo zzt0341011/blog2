@@ -6,7 +6,6 @@
 
 - [Download via GitHub](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.3.2/NB4A-1.3.2-armeabi-v7a.apk)
 - [Cloud Storage Download Link 1](https://u.pcloud.link/publink/show?code=XZWyYv0Znpr3uMJ2FzhSDq9HrLYG1ulufqhV)
-- [Cloud Storage Download Link 2](https://drive.filen.io/d/2f22a890-b620-4520-874d-eb412ba484bf#5Wm1vwXM1xksbl11mJHYYuX8COJkMW4G)
 
 ## Import Node
 
