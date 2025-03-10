@@ -40,7 +40,7 @@ enableGitInfo = true
 # [[menu.before]]
 [[menu.after]]
   name = "Node for $5 USDT per year"
-  url = "https://bnb.lat/buy/1"
+  url = "https://bnb.lat/buy/3"
   weight = 20
 [params]
 # 黑暗模式
