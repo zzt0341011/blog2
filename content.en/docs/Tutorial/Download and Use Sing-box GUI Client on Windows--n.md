@@ -62,7 +62,7 @@ vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&
 
 
 - [Download and Use Sing-Box GUI on MAC Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/)
-- [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)
+- [High-Speed Sing-Box Node, Only $5 per Year](https://pay.v2box.pro)
 
 
 

@@ -28,7 +28,7 @@ type: docs
 
 1. Download and register cryptocurrency exchanges, such as [OKX](https://pan1.mene.lol/s/gaAU0) and Bitget
 2. Buy cryptocurrencies, such as: USDT
-3. Pay me USDT, select trc20 network：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
+3. Pay me USDT, select trc20 network：TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
 4. Send me an email，leeulen60@gmail.com  I will send you VPN nodes in five countries with unlimited traffic
 
 
@@ -43,7 +43,7 @@ type: docs
 - [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
 
 - [Download and Use Sing-Box GUI on MAC Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/)
-- [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)
+- [High-Speed Sing-Box Node, Only $5 per Year](https://pay.v2box.pro)
 
 
 

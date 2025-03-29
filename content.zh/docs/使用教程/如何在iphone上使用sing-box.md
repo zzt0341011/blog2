@@ -67,4 +67,4 @@ vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&
 
 - [windows版sing-box使用方法--nekoray](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/)
 
-- 1年5USDT，[点击购买](https://bnb.lat/buy/3)，无限流量
+- 1年5USDT，[点击购买](https://pay.v2box.pro)，无限流量

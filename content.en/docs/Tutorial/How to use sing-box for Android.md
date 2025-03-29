@@ -5,7 +5,7 @@
 ## Download
 
 - [Download via GitHub](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.3.2/NB4A-1.3.2-armeabi-v7a.apk)
-- [Cloud Storage Download Link 1](https://u.pcloud.link/publink/show?code=XZWyYv0Znpr3uMJ2FzhSDq9HrLYG1ulufqhV)
+- [Cloud Storage Download Link 1](https://pan1.mene.lol/s/5Xvia)
 
 ## Import Node
 
@@ -36,4 +36,4 @@
 - [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
 
 - [Download and Use Sing-Box GUI on MAC Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/)
-- [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)
+- [High-Speed Sing-Box Node, Only $5 per Year](https://pay.v2box.pro)

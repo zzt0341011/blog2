@@ -26,4 +26,4 @@
 - [windows版sing-box使用方法--nekoray](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/)
 
 - [苹果电脑sing-box使用方法](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%A6%82%E4%BD%95%E5%9C%A8iphone%E4%B8%8A%E4%BD%BF%E7%94%A8sing-box/)
-- 1年5USDT，[点击购买](https://bnb.lat/buy/3)，无限流量
+- 1年5USDT，[点击购买](https://pay.v2box.pro)，无限流量

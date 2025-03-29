@@ -8,7 +8,7 @@ Moreover, sing-box VT supports the management of local, iCloud, and remote sing-
 ## download
 
 - [Download through the App Store](https://apps.apple.com/us/app/sing-box-vt/id6673731168)
-- It should be noted that this app is not available in the China App Store, and you [need a U.S. Apple ID](https://bnb.lat/buy/2) to download it
+- It should be noted that this app is not available in the China App Store, and you [need a U.S. Apple ID](https://pay.v2box.pro) to download it
 
 ![sing-box-vt-003.png](https://sing-box.info/img/sing-box-vt-000003.png)
 
@@ -47,7 +47,7 @@ vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&
 
 - [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
 
-- [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/1)
+- [High-Speed Sing-Box Node, Only $5 per Year](https://pay.v2box.pro)
 
 
 
