@@ -1,3 +1,6 @@
+代理上传
+git config --global http.proxy http://127.0.0.1:10808
+git config --global https.proxy http://127.0.0.1:10808
 hugo  108版本，主题2021版本,目录E:\hugo_0.108.0_windows-amd64\blog2
 其他框架：mkdocs、gitbook
 1、先创建ssh密钥
