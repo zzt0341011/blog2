@@ -33,6 +33,11 @@
 
 ![GUI.for.SingBox使用教程7](https://sing-box.info/img/GUI.for.SingBox使用教程7.png)
 
+### 八国稳定节点 年费10usdt
+1. 价格：每年10usdt，包含：美国、法国、英国、德国、保加利亚、新加坡、日本、波兰等国节点
+2. 付款地址：0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b    网络选择：Arbitrum One
+3. 截图付款成功页面，给我发邮件：leeulen60@gmail.com
+4. 收到邮件以后，我把vpn节点发送给你
 
 ###  [点击首页下载软件](https://sing-box.info/zh)
 
@@ -42,4 +47,3 @@
 
 ###  [windows版sing-box使用方法--nekoray](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/)
 
-###  1年60元，[点击购买](https://pay.v2box.pro)，无限流量

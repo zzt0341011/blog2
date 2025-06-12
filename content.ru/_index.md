@@ -33,13 +33,13 @@ Sing-box поддерживает несколько платформ, вклю�
 | 4 | windows | [GUI.for.SingBox](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-GUI.for.SingBox/) | [Нажмите для загрузки](https://sing-box.info/soft/GUI.for.SingBox-windows-amd64.zip) | sing-box |
 [](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%A6%82%E4%BD%95%E5%9C%A8iphone%E4%B8%8A%E4%BD%BF%E7%94%A8sing-box/)
 
-## Получите стабильный VPN-узел всего за 5 долларов в год
+### Стабильные VPN-узлы из восьми стран – годовая подписка 10 USDT
 
-1. Загрузите и зарегистрируйтесь на криптовалютных биржах, таких как [OKX](https://pan1.mene.lol/s/gaAU0) и bybit
-2. Купить криптовалюты, такие как: USDT, USDC
-3. Заплатите мне USDT, выберите сеть trc20：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
-4. Адрес оплаты USDC, сетевой выбор полигона：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
-5. Напишите мне на почту leeulen60@gmail.com, и я отправлю вам VPN-узлы в пяти странах с неограниченным объемом данных.
+1. **Цена:** 10 USDT в год. Включает узлы из следующих стран: США, Франция, Великобритания, Германия, Болгария, Сингапур, Япония, Польша.
+2. **Адрес для оплаты:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
+   **Сеть:** Arbitrum One
+3. Сделайте скриншот страницы с подтверждением успешной оплаты и отправьте его на email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
+4. После получения письма я вышлю вам VPN-узлы.
 
 
 - [Бесплатный обмен узлами Sing-box, длительное обновление](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-%D1%83%D0%B7%D0%B5%D0%BB-Sing-Box-%D0%B4%D0%BE%D0%BB%D0%B3%D0%BE%D1%81%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/)
@@ -51,7 +51,7 @@ Sing-box поддерживает несколько платформ, вклю�
 - [Метод использования Sing-box для Windows - nekoray](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%9A%D0%B0%D0%BA-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-Sing-Box-%D0%B2-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-Windows--n/)
 
 - [Метод использования Sing-box на компьютере Apple](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%BA%D0%B0%D0%BA-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-Sing-Box-VT-%D0%BD%D0%B0-iPhone/)
-- [Всего 5 долларов, использование высокоскоростных узлов на протяжении 1 года](https://pay.v2box.pro)
+
 
 
 

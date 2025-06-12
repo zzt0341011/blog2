@@ -59,6 +59,11 @@ vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&
 - 所以现在貌似还没有中文版，上面的图片是我翻译的，便于中国用户观看
 - 如果不喜欢使用英文版，也有其他软件可以选择，比如stash、[shadorocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、[v2box](https://v2box.pro/zh)、[karing](https://apps.apple.com/us/app/karing/id6472431552)等
 - 推荐比较稳定的机场：[魔界](https://www.mojie.me/#/register?code=BpCuERz0)，纯流量，不限时长。
+### 八国稳定节点 年费10usdt
+1. 价格：每年10usdt，包含：美国、法国、英国、德国、保加利亚、新加坡、日本、波兰等国节点
+2. 付款地址：0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b    网络选择：Arbitrum One
+3. 截图付款成功页面，给我发邮件：leeulen60@gmail.com
+4. 收到邮件以后，我把vpn节点发送给你
 - [免费sing-box节点分享、长期更新](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
 
 - [安卓版sing-box使用方法](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
@@ -67,4 +72,3 @@ vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&
 
 - [windows版sing-box使用方法--nekoray](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/)
 
-- 1年5USDT，[点击购买](https://pay.v2box.pro)，无限流量

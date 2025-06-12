@@ -24,12 +24,13 @@ type: docs
 | 3 | ios | [sing-box VT](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/) | [Click to download](https://apps.apple.com/us/app/sing-box-vt/id6673731168)  | sing-box |
 | 4 | windows | [GUI.for.SingBox](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-windows-gui.for.singbox/) | [Click to download](https://sing-box.info/soft/GUI.for.SingBox-windows-amd64.zip) | sing-box |
 
-## Get a stable VPN node for only $5 a year
+### Stable VPN Nodes in 8 Countries – Annual Fee: 10 USDT
 
-1. Download and register cryptocurrency exchanges, such as [OKX](https://pan1.mene.lol/s/gaAU0) and Bitget
-2. Buy cryptocurrencies, such as: USDT
-3. Pay me USDT, select trc20 network：TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
-4. Send me an email，leeulen60@gmail.com  I will send you VPN nodes in five countries with unlimited traffic
+1. **Price:** 10 USDT per year. Includes nodes from the following countries: USA, France, UK, Germany, Bulgaria, Singapore, Japan, and Poland.
+2. **Payment Address:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
+   **Network:** Arbitrum One
+3. Take a screenshot of the successful payment page and send it to this email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
+4. After I receive your email, I will send you the VPN node details.
 
 
 
@@ -43,7 +44,7 @@ type: docs
 - [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
 
 - [Download and Use Sing-Box GUI on MAC Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/)
-- [High-Speed Sing-Box Node, Only $5 per Year](https://pay.v2box.pro)
+
 
 
 

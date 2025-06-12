@@ -36,6 +36,14 @@ vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&
 
 ![sing-box-vt-001.png](https://sing-box.info/img/sing-box-vt-0001-en.png)
 
+### Stable VPN Nodes in 8 Countries – Annual Fee: 10 USDT
+
+1. **Price:** 10 USDT per year. Includes nodes from the following countries: USA, France, UK, Germany, Bulgaria, Singapore, Japan, and Poland.
+2. **Payment Address:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
+   **Network:** Arbitrum One
+3. Take a screenshot of the successful payment page and send it to this email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
+4. After I receive your email, I will send you the VPN node details.
+
 
 - If you prefer not to use the version, there are other software options available, such as Stash, [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), [v2box](https://v2box.pro/), and [Karing](https://apps.apple.com/us/app/karing/id6472431552)
 - I recommend the following relatively stable VPN providers: [Magic World](https://www.mojie.me/#/register?code=BpCuERz0), [Baby Cloud](https://bby010.com/#/register?code=8xTTMr2f), and [Mars Alliance](https://hxlm.org/#/register?code=urPAR3Sp).
@@ -47,7 +55,7 @@ vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&
 
 - [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
 
-- [High-Speed Sing-Box Node, Only $5 per Year](https://pay.v2box.pro)
+
 
 
 

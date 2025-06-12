@@ -39,6 +39,14 @@ https://bjly.mene.lol:5269/hui/D^Y^WiB0V.D^Y^WiB0V
 
 ![GUI.for.SingBox使用教程7](https://sing-box.info/img/GUI.for.SingBox使用教程7.png)
 
+### Стабильные VPN-узлы из восьми стран – годовая подписка 10 USDT
+
+1. **Цена:** 10 USDT в год. Включает узлы из следующих стран: США, Франция, Великобритания, Германия, Болгария, Сингапур, Япония, Польша.
+2. **Адрес для оплаты:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
+   **Сеть:** Arbitrum One
+3. Сделайте скриншот страницы с подтверждением успешной оплаты и отправьте его на email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
+4. После получения письма я вышлю вам VPN-узлы.
+
 
 ###  [Нажмите на домашнюю страницу, чтобы загрузить программное обеспечение.](https://sing-box.info/ru)
 
@@ -50,4 +58,3 @@ https://bjly.mene.lol:5269/hui/D^Y^WiB0V.D^Y^WiB0V
 - [Метод использования Sing-box для Windows - nekoray](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%9A%D0%B0%D0%BA-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-Sing-Box-%D0%B2-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-Windows--n/)
 
 - [Метод использования Sing-box на компьютере Apple](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%BA%D0%B0%D0%BA-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-Sing-Box-VT-%D0%BD%D0%B0-iPhone/)
-- [Всего 5 долларов, использование высокоскоростных узлов на протяжении 1 года](https://pay.v2box.pro)
