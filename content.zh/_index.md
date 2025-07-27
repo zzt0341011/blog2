@@ -5,7 +5,7 @@ type: docs
 
 ## sing-box介绍
 
-[sing-box](https://github.com/SagerNet/sing-box)是一款开源代理软件，它可以借助于服务器改变你访问互联网的ip地址，比如，你的所在的国家不支持[chatgpt](https://chatgpt.com/)，你就可以借助这款软件，sing-box软件类似于v2rayN、clash for window、clash.meta、[hiddify](https://hiddify.me/)、[v2box](https://v2box.pro/)、[shadorocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、karing、surge、[stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)等，但是它有很多新的特性。比如它在苹果软件商店是免费下载的，不需要付费下载，**sing-box**支持的协议有很多，比如shadowrockets、vmess、vless、reality、Trojan、hysteria2等协议。
+[sing-box](https://github.com/SagerNet/sing-box)是一款开源代理软件，它可以借助于服务器改变你访问互联网的ip地址，比如，你的所在的国家不支持[chatgpt](https://chatgpt.com/)，你就可以借助这款软件，sing-box软件类似于v2rayN、clash for window、clash.meta、[hiddify](https://hiddify.me/)、[v2box](https://v2box.pro/)、[shadorocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、[Karing](https://karing.biz), [flclash](https://flclash.xyz),[mahsang](https://mahsang.pro)、surge、[stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)等，但是它有很多新的特性。比如它在苹果软件商店是免费下载的，不需要付费下载，**sing-box**支持的协议有很多，比如shadowrockets、vmess、vless、reality、Trojan、hysteria2等协议。
 
 ![sing-box介绍](https://sing-box.info/img/sing-box介绍.jpg)
 
@@ -24,11 +24,21 @@ type: docs
 | 3 | ios | [sing-box VT](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%A6%82%E4%BD%95%E5%9C%A8iphone%E4%B8%8A%E4%BD%BF%E7%94%A8sing-box/) | [点击下载](https://apps.apple.com/us/app/sing-box-vt/id6673731168)  | sing-box |
 | 4 | windows | [GUI.for.SingBox](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/GUI.for.SingBox%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/) | [点击下载](https://sing-box.info/soft/GUI.for.SingBox-windows-amd64.zip) | sing-box |
 
-### 八国稳定节点 年费10usdt
-1. 价格：每年10usdt，包含：美国、法国、英国、德国、保加利亚、新加坡、日本、波兰等国节点
-2. 付款地址：0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b    网络选择：Arbitrum One
-3. 截图付款成功页面，给我发邮件：leeulen60@gmail.com
-4. 收到邮件以后，我把vpn节点发送给你
+## 机场推荐
+
+| 机场名称 | 价格 | 备注     |
+|------|----------|--------------|
+| [魔戒](https://www.mojie.me/#/register?code=BpCuERz0)    | 15元     | 130G不限时 |
+| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55元     | 600G不限时   |
+| [新谷歌](https://xingoogle0.cc/auth/register?code=in46IT)    | 20元半年     | 360G       |
+| [穿山甲](https://af001.affcsj.com/#/register?code=kfW7nuyP)    | 50元一年     | 每月30G   |
+| [闪电猫](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL)    | 98元一年     | 每月30G       |
+| [土拔鼠](https://tuboshu.io/auth/register?code=6ulsZW)    | 500元     | 5700G每年       |
+| [网际快车](https://wjkc66.vip?c=REZUOC)    | 7元     | 不限时间       |
+| [帕克云](https://jump.923ka.com/#login?code=Ax6eLJs9)    | 36元     | 不限时间       |
+| [直连](https://bnb.lat/buy/3)    | 37元一年     | 不限流量       |
+
+### leeulen60@gmail.com
 
 
 
