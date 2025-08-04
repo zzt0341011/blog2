@@ -33,21 +33,23 @@ Sing-box поддерживает несколько платформ, вклю�
 | 4 | windows | [GUI.for.SingBox](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-GUI.for.SingBox/) | [Нажмите для загрузки](https://sing-box.info/soft/GUI.for.SingBox-windows-amd64.zip) | sing-box |
 [](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%A6%82%E4%BD%95%E5%9C%A8iphone%E4%B8%8A%E4%BD%BF%E7%94%A8sing-box/)
 
-## Рекомендуемые VPN-сервисы
+## Рекомендуемые прокси-провайдеры
 
-| Название сервиса | Цена        | Примечание                    |
-|------------------|-------------|-------------------------------|
-| [Mojie](https://www.mojie.me/#/register?code=BpCuERz0)         | 15 юаней     | 130 ГБ, без ограничения по времени |
-| [Baobei Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55 юаней     | 600 ГБ, без ограничения по времени |
-| [New Google](https://xingoogle0.cc/auth/register?code=in46IT)   | 20 юаней / полгода | 360 ГБ                  |
-| [Pangolin](https://af001.affcsj.com/#/register?code=kfW7nuyP)   | 50 юаней / год    | 30 ГБ в месяц              |
-| [Flash Cat](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL) | 98 юаней / год    | 30 ГБ в месяц              |
-| [Marmot](https://tuboshu.io/auth/register?code=6ulsZW)          | 500 юаней    | 5700 ГБ в год              |
-| [Net Express](https://wjkc66.vip?c=REZUOC)                      | 7 юаней      | Без ограничения по времени |
-| [Parker Cloud](https://jump.923ka.com/#login?code=Ax6eLJs9)     | 36 юаней     | Без ограничения по времени |
-| [Direct Link](https://bnb.lat/buy/3)                            | 37 юаней / год   | Неограниченный трафик     |
+| Название провайдера                                                           | Цена   | Примечание                          |
+| ----------------------------------------------------------------------------- | ------ | ----------------------------------- |
+| [Властелин колец](https://www.mojie.me/#/register?code=BpCuERz0)              | 2 USDT    | 130 ГБ, без ограничения по времени  |
+| [Нунгфу Спринг](https://www.nfsq.us/#/register?code=i1fXTMYk)                 | 2 USDT    | 200 ГБ, без ограничения по времени  |
+| [Облачко](https://web1.bby011.com/#/register?code=8xTTMr2f)                   | 8 USDT    | 600 ГБ, без ограничения по времени  |
+| [Минеральная вода](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c) | 1 USDT    | 80 ГБ, без ограничения по времени   |
+| [Новый Google](https://xingoogle0.cc/auth/register?code=in46IT)               | 3 USDT    | 360 ГБ на 6 месяцев                 |
+| [Молниеносный кот](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL)    | 8 USDT    | 360 ГБ на 1 год                     |
+| [Суслик](https://tuboshu.io/auth/register?code=6ulsZW)                        | 70 USDT   | 5700 ГБ в год                       |
+| [Интернет-экспресс](https://wjkc66.vip?c=REZUOC)                              | 1 USDT     | 20 ГБ, без ограничения по времени   |
+| [Крутой](https://6.66jc.top/#/login?code=sT9kLfc6)                            | 2 USDT    | 200 ГБ, без ограничения по времени  |
+| [Пять Мао](https://www.freebb.me/#/register?code=HNjWYnFT)                    | 3 USDT    | 1000 ГБ, без ограничения по времени |
+| [Прямое подключение](https://bnb.lat/buy/3)                                   | 5 USDT | Безлимит на 1 год                   |
 
-### leeulen60@gmail.com
+* [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 
 
 - [Бесплатный обмен узлами Sing-box, длительное обновление](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-%D1%83%D0%B7%D0%B5%D0%BB-Sing-Box-%D0%B4%D0%BE%D0%BB%D0%B3%D0%BE%D1%81%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/)
