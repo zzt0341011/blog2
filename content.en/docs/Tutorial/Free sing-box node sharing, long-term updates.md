@@ -366,4 +366,4 @@ vless://fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf@91.193.58.238:8880?encryption=none&
 - [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
 
 - [Download and Use Sing-Box GUI on MAC Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/)
-- [High-Speed Sing-Box Node, Only $5 per Year](https://pay.v2box.pro)
+- [High-Speed Sing-Box Node, Only $5 per Year](https://bnb.lat/buy/3)

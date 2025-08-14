@@ -12,7 +12,7 @@
 
 ## Шаг 2. Импортируйте узлы
 
-- [Вот бесплатный узел Single-Box](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B99%E6%9C%884%E6%97%A5%E6%9B%B4%E6%96%B0/), предоставленный этим сайтом. Нажмите, чтобы скопировать и импортировать.
+- [Вот бесплатный узел Single-Box](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-%D1%83%D0%B7%D0%B5%D0%BB-Sing-Box-%D0%B4%D0%BE%D0%BB%D0%B3%D0%BE%D1%81%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/), предоставленный этим сайтом. Нажмите, чтобы скопировать и импортировать.
 
 
 ![nekobox使用2](https://sing-box.info/img/nekobox使用2.png)

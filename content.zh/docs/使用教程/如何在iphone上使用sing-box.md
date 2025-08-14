@@ -57,7 +57,7 @@ vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&
 
 - sing-box VT由于在2024年9月18日才上线的[appstore](https://www.apple.com/app-store/)
 - 所以现在貌似还没有中文版，上面的图片是我翻译的，便于中国用户观看
-- 如果不喜欢使用英文版，也有其他软件可以选择，比如stash、[shadorocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、[v2box](https://v2box.pro/zh)、[karing](https://apps.apple.com/us/app/karing/id6472431552)等
+- 如果不喜欢使用英文版，也有其他软件可以选择，比如stash、[shadorocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、[v2box](https://v2box.pro/zh)、[karing](https://karing.biz/zh)等
 ## 机场推荐
 
 | 机场名称 | 价格 | 备注     |

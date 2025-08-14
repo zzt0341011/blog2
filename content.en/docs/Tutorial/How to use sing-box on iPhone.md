@@ -8,7 +8,7 @@ Moreover, sing-box VT supports the management of local, iCloud, and remote sing-
 ## download
 
 - [Download through the App Store](https://apps.apple.com/us/app/sing-box-vt/id6673731168)
-- It should be noted that this app is not available in the China App Store, and you [need a U.S. Apple ID](https://pay.v2box.pro) to download it
+- It should be noted that this app is not available in the China App Store, and you [need a U.S. Apple ID](https://bnb.lat/buy/2) to download it
 
 ![sing-box-vt-003.png](https://sing-box.info/img/sing-box-vt-000003.png)
 
@@ -63,7 +63,7 @@ vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&
 4. After I receive your email, I will send you the VPN node details.
 
 
-- If you prefer not to use the version, there are other software options available, such as Stash, [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), [v2box](https://v2box.pro/), and [Karing](https://apps.apple.com/us/app/karing/id6472431552)
+- If you prefer not to use the version, there are other software options available, such as Stash, [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), [v2box](https://v2box.pro/), and [Karing](https://karing.biz)
 - I recommend the following relatively stable VPN providers: [Magic World](https://www.mojie.me/#/register?code=BpCuERz0), [Baby Cloud](https://bby010.com/#/register?code=8xTTMr2f), and [Mars Alliance](https://hxlm.org/#/register?code=urPAR3Sp).
 - [Free Sing-Box Network Nodes](https://sing-box.info/docs/Tutorial/Free-sing-box-node-sharing-long-term-updates/)
 

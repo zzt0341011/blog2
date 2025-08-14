@@ -20,7 +20,7 @@
 
 ###  第四步、点击服务器，导入**sing-box节点**
 
-- 打开[免费sing-box节点分享地址](https://sing-box.info/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
+- 打开[免费sing-box节点分享地址](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
 - 复制节点，点击服务器，从粘贴板导入**sing-box**节点
 
 ![客户端nekoray使用5](https://sing-box.info/img/客户端nekoray使用5.png)
