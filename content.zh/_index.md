@@ -11,7 +11,7 @@ type: docs
 
 ## sing-box支持哪些平台？
 
-[sing-box](https://sing-box.sagernet.org/) 是免费跨平台代理软件（The universal proxy platform），客户端支持 Windows、Mac、Android、iOS 、linux、 Apple TV 等平台上使用。
+[sing-box](https://sing-box.info/) 是免费跨平台代理软件（The universal proxy platform），客户端支持 Windows、Mac、Android、iOS 、linux、 Apple TV 等平台上使用。
 
 
 ## sing-box下载地址
@@ -26,18 +26,28 @@ type: docs
 
 ## 机场推荐
 
+
 | 机场名称 | 价格 | 备注     |
 |------|----------|--------------|
-| [魔戒](https://www.mojie.me/#/register?code=BpCuERz0)    | 15元     | 130G不限时 |
-| [农夫山泉](https://www.nfsq.us/#/register?code=i1fXTMYk)    | 15元     | 200G不限时       |
-| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55元     | 600G不限时   |
-| [矿泉水](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c)    | 10元     | 80G不限时   |
-| [新谷歌](https://xingoogle0.cc/auth/register?code=in46IT)    | 20元     | 360G半年       |
-| [闪电猫](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL)    | 98元     | 1年360G |
-| [土拔鼠](https://tuboshu.io/auth/register?code=6ulsZW)    | 500元     | 1年5700G |
-| [网际快车](https://wjkc66.vip?c=REZUOC)    | 7元     | 20G不限时       |
-| [牛逼](https://6.66jc.top/#/login?code=sT9kLfc6)    | 13元     | 200G不限时       |
-| [五毛](https://www.freebb.me/#/register?code=HNjWYnFT)    | 24元     | 1000G不限时       |
+| [农夫山泉](https://www.nfsq.us/#/register?code=i1fXTMYk)    | 15元    | 200G不限时       |
+| [速达](https://mala.sudatech.store/register?code=3DYnOBtE)    | 15元   | 100G不限时       |
+| [魔戒](https://mojie.ws/#/register?code=BpCuERz0)    | 15元     | 130G不限时 |
+| [星轨](https://bd.srcloud.art/#/register?code=fvyGkr5j)    | 12元     | 60G不限时       |
+| [矿泉水](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c) | 10元 | 80G不限时   |
+| [ofonet](https://kk.ofopp.net/#/register?code=A2UmuXR8)    | 38元     | 100G不限时       |
+| [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0)    | 37元     | 200G不限时      |
+| [极风云](https://fast.xn--osv801i.com/#/register?code=wwzb4LPU)    | 20元  | 200G不限时   |
+| [网际快车](https://wjkc66.vip?c=REZUOC)    | 7元     | 20G不限时     |
+| [字节狗](https://user.bytedog.icu/#/register?code=GXPuAhzt)    | 21元  | 80G不限时    |
+| [XLM](https://v2.ixlmo.net/index.php#/register?code=9XuwHmFC)    | 22元     | 120G1年 |
+| [自由猫](https://us.freecat.cc/register?code=czdF7PXY)    | 50元   | 500G不限时   |
+| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55元     | 600G不限时 |
+| [新谷歌](https://xingoogle0.cc/auth/register?code=in46IT)    | 20元     | 360G半年   |
+| [牛逼](https://6666b.idsduf.com/#/login?code=sT9kLfc6)    | 13元     | 200G不限时   |
+| [五毛](https://www.freebb.me/#/register?code=HNjWYnFT)    | 24元     | 1000G不限时     |
+| [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)| 20元  | 1000G不限时    |
+| [赔钱](https://xn--mes358aby2apfg.com/register?code=OufF6cCL)| 19元   | 1000G不限时   |
+| [一元](https://xn--4gq62f52gdss.ink/#/register?code=neolm7FH)| 12元  | 600G1年    |
 | [直连](https://bnb.lat/buy/3)    | 5usdt     | 1年不限量       |
 
 - leeulen60@gmail.com
