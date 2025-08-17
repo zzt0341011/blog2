@@ -11,7 +11,7 @@ type: docs
 
 ## What platforms does sing-box support?
 
-[sing-box](https://sing-box.sagernet.org/) is a free cross-platform proxy software (The universal proxy platform), and the client supports use on Windows, Mac, Android, iOS, Linux, Apple TV and other platforms.
+[sing-box](https://sing-box.info/) is a free cross-platform proxy software (The universal proxy platform), and the client supports use on Windows, Mac, Android, iOS, Linux, Apple TV and other platforms.
 
 
 ## sing-box download address
@@ -26,19 +26,20 @@ type: docs
 
 ## Recommended Proxy Providers
 
-| Provider Name                                                              | Price  | Notes                 |
-| -------------------------------------------------------------------------- | ------ | --------------------- |
-| [Lord of the Rings](https://www.mojie.me/#/register?code=BpCuERz0)         | 2 USDT    | 130GB, no time limit  |
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk)              | 2 USDT    | 200GB, no time limit  |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)             | 8 USDT    | 600GB, no time limit  |
-| [Mineral Water](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c) | 1 USDT    | 80GB, no time limit   |
-| [New Google](https://xingoogle0.cc/auth/register?code=in46IT)              | 3 USDT    | 360GB for 6 months    |
-| [Lightning Cat](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL)    | 8 USDT    | 360GB for 1 year      |
-| [Groundhog](https://tuboshu.io/auth/register?code=6ulsZW)                  | 70 USDT   | 5700GB per year       |
-| [Internet Express](https://wjkc66.vip?c=REZUOC)                            | 1 USDT     | 20GB, no time limit   |
-| [Awesome](https://6.66jc.top/#/login?code=sT9kLfc6)                        | 2 USDT    | 200GB, no time limit  |
-| [Five Mao](https://www.freebb.me/#/register?code=HNjWYnFT)                 | 3 USDT    | 1000GB, no time limit |
-| [Direct Connect](https://bnb.lat/buy/3)                                    | 5 USDT | Unlimited for 1 year  |
+| Provider                                                                   | Price | Notes                  |
+| -------------------------------------------------------------------------- | ----- | ---------------------- |
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk)              | 2USDT   | 200G, no time limit    |
+| [Suda](https://mala.sudatech.store/register?code=3DYnOBtE)                 | 2USDT   | 100G, no time limit    |
+| [Mojie](https://mojie.ws/#/register?code=BpCuERz0)                         | 2USDT   | 130G, no time limit    |
+| [Xinggui](https://bd.srcloud.art/#/register?code=fvyGkr5j)                 | 1.8USDT   | 60G, no time limit     |
+| [Mineral Water](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c) | 1.6USDT   | 80G, no time limit     |
+| [ofonet](https://kk.ofopp.net/#/register?code=A2UmuXR8)                    | 5USDT   | 100G, no time limit    |
+| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                      | 5USDT   | 200G, no time limit    |
+| [Jifengyun](https://fast.xn--osv801i.com/#/register?code=wwzb4LPU)         | 3USDT   | 200G, no time limit    |
+| [Wangji Express](https://wjkc66.vip?c=REZUOC)                              | 1USDT    | 20G, no time limit     |
+| [Bytedog](https://user.bytedog.icu/#/register?code=GXPuAhzt)               | 3USDT   | 80G, no time limit     |
+| [XLM](https://v2.ixlmo.net/index.php#/register?code=9XuwHmFC)              | 3USDT   | 120G, valid for 1 year |
+| [FreeCat](https://us.freecat.cc/register?code=czdF7PXY)                    | 7USDT   | 500G, no time limit    |
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 
