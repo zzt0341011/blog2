@@ -35,20 +35,16 @@ Sing-box поддерживает несколько платформ, вклю�
 
 ## Рекомендуемые прокси-провайдеры
 
-| Провайдер                                                                  | Цена     | Примечания                       |
-| -------------------------------------------------------------------------- | -------- | -------------------------------- |
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk)              | 2 USDT   | 200G, без ограничений по времени |
-| [Suda](https://mala.sudatech.store/register?code=3DYnOBtE)                 | 2 USDT   | 100G, без ограничений по времени |
-| [Mojie](https://mojie.ws/#/register?code=BpCuERz0)                         | 2 USDT   | 130G, без ограничений по времени |
-| [Xinggui](https://bd.srcloud.art/#/register?code=fvyGkr5j)                 | 1.8 USDT | 60G, без ограничений по времени  |
-| [Mineral Water](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c) | 1.6 USDT | 80G, без ограничений по времени  |
-| [ofonet](https://kk.ofopp.net/#/register?code=A2UmuXR8)                    | 5 USDT   | 100G, без ограничений по времени |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                      | 5 USDT   | 200G, без ограничений по времени |
-| [Jifengyun](https://fast.xn--osv801i.com/#/register?code=wwzb4LPU)         | 3 USDT   | 200G, без ограничений по времени |
-| [Wangji Express](https://wjkc66.vip?c=REZUOC)                              | 1 USDT   | 20G, без ограничений по времени  |
-| [Bytedog](https://user.bytedog.icu/#/register?code=GXPuAhzt)               | 3 USDT   | 80G, без ограничений по времени  |
-| [XLM](https://v2.ixlmo.net/index.php#/register?code=9XuwHmFC)              | 3 USDT   | 120G, действительно 1 год        |
-| [FreeCat](https://us.freecat.cc/register?code=czdF7PXY)                    | 7 USDT   | 500G, без ограничений по времени |
+| Поставщик услуг | Цена | Примечания |
+|---|---|---|
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 2USDT | 200G без ограничений по времени |
+| [Star Orbit](https://bd.srcloud.art/#/register?code=fvyGkr5j) | 2USDT | 60G без ограничений по времени |
+| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0) | 5USDT | 200G без ограничений по времени |
+| [Internet Express](https://wjkc66.vip?c=REZUOC) | 1USDT | 20G без ограничений по времени |
+| [Byte Dog](https://user.bytedog.icu/#/register?code=GXPuAhzt) | 3USDT | 80G без ограничений по времени |
+| [Free Cat](https://us.freecat.cc/register?code=czdF7PXY) | 7USDT | 500G без ограничений по времени |
+| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 8USDT | 600G без ограничений по времени |
+| [Direct Connection](https://bnb.lat/buy/3) | 5USDT | Безлимитный трафик на 1 год |
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 

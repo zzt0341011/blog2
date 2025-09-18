@@ -26,20 +26,17 @@ type: docs
 
 ## Recommended Proxy Providers
 
-| Provider                                                                   | Price | Notes                  |
-| -------------------------------------------------------------------------- | ----- | ---------------------- |
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk)              | 2USDT   | 200G, no time limit    |
-| [Suda](https://mala.sudatech.store/register?code=3DYnOBtE)                 | 2USDT   | 100G, no time limit    |
-| [Mojie](https://mojie.ws/#/register?code=BpCuERz0)                         | 2USDT   | 130G, no time limit    |
-| [Xinggui](https://bd.srcloud.art/#/register?code=fvyGkr5j)                 | 1.8USDT   | 60G, no time limit     |
-| [Mineral Water](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c) | 1.6USDT   | 80G, no time limit     |
-| [ofonet](https://kk.ofopp.net/#/register?code=A2UmuXR8)                    | 5USDT   | 100G, no time limit    |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                      | 5USDT   | 200G, no time limit    |
-| [Jifengyun](https://fast.xn--osv801i.com/#/register?code=wwzb4LPU)         | 3USDT   | 200G, no time limit    |
-| [Wangji Express](https://wjkc66.vip?c=REZUOC)                              | 1USDT    | 20G, no time limit     |
-| [Bytedog](https://user.bytedog.icu/#/register?code=GXPuAhzt)               | 3USDT   | 80G, no time limit     |
-| [XLM](https://v2.ixlmo.net/index.php#/register?code=9XuwHmFC)              | 3USDT   | 120G, valid for 1 year |
-| [FreeCat](https://us.freecat.cc/register?code=czdF7PXY)                    | 7USDT   | 500G, no time limit    |
+| Service Provider | Price | Notes |
+|---|---|---|
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 2USDT | 200G unlimited time |
+| [Suda](https://mala.sudatech.store/register?code=3DYnOBtE) | 2USDT | 100G unlimited time |
+| [Mineral Water](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c) | 1USDT | 80G unlimited time |
+| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 5USDT | 100G unlimited time |
+| [Internet Express](https://wjkc66.vip?c=REZUOC) | 1USDT | 20G unlimited time |
+| [Byte Dog](https://user.bytedog.icu/#/register?code=GXPuAhzt) | 3USDT | 80G unlimited time |
+| [Free Cat](https://us.freecat.cc/register?code=czdF7PXY) | 7USDT | 500G unlimited time |
+| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 8USDT | 600G unlimited time |
+| [Direct Connection](https://bnb.lat/buy/3) | 5USDT | Unlimited data for 1 year |
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 
