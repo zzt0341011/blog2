@@ -29,7 +29,7 @@ type: docs
 
 | 机场名称 | 价格 | 备注     |
 |------|----------|--------------|
-| [农夫山泉](https://www.nfsq.us/#/register?code=i1fXTMYk)    | 15元    | 200G不限时       |
+| [农夫山泉](https://07.nfsq.us/#/register?code=i1fXTMYk)    | 15元    | 200G不限时       |
 | [星轨](https://bd.srcloud.art/#/register?code=fvyGkr5j)    | 12元     | 60G不限时       |
 | [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)    | 38元     | 100G不限时       |
 | [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0)    | 37元     | 200G不限时      |
