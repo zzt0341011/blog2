@@ -36,19 +36,26 @@ vless://dc7b3bf1-91a2-46a8-9522-851506b7e796@193.9.45.244:10770?encryption=none&
 
 ![sing-box-vt-001.png](https://sing-box.info/img/sing-box-vt-0001-en.png)
 
-## Recommended Proxy Providers
+## Recommended VPN Providers
 
-| Service Provider | Price | Notes |
-|---|---|---|
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 2USDT | 200G unlimited time |
-| [Suda](https://mala.sudatech.store/register?code=3DYnOBtE) | 2USDT | 100G unlimited time |
-| [Mineral Water](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c) | 1USDT | 80G unlimited time |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 5USDT | 100G unlimited time |
-| [Internet Express](https://wjkc66.vip?c=REZUOC) | 1USDT | 20G unlimited time |
-| [Byte Dog](https://user.bytedog.icu/#/register?code=GXPuAhzt) | 3USDT | 80G unlimited time |
-| [Free Cat](https://us.freecat.cc/register?code=czdF7PXY) | 7USDT | 500G unlimited time |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 8USDT | 600G unlimited time |
-| [Direct Connection](https://bnb.lat/buy/3) | 5USDT | Unlimited data for 1 year |
+* The following providers charge based on data usage, and their websites include tutorials for software installation and usage.
+* After purchasing data, there is **no time limit** — usage continues until the data is exhausted.
+
+| Name                                                                     | Price | Data   | Number of Nodes |
+| :----------------------------------------------------------------------- | :---- | :----- | :-------------- |
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=RaUmorb2)            | ¥15   | 200 GB | 30              |
+| [Lord of the Rings](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | ¥15   | 130 GB | 48              |
+| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                    | ¥4.5  | 10 GB  | 42              |
+| [Internet Express](https://wjkc66.vip?c=REZUOC)                          | ¥7    | 20 GB  | 54              |
+| [Top VPN](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG)        | ¥12   | 200 GB | 43              |
+| [Flying Bird](https://feiniaoyun.xyz/#/register?code=GpIqYOb5)           | ¥10   | 200 GB | 35              |
+| [One Cent](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)        | ¥12   | 100 GB | 40              |
+| [AwesomeVPN](https://6666b.idsduf.com/#/login?code=sT9kLfc6)             | ¥13   | 200 GB | 41              |
+| [Super Saver](https://web1.bby011.com/#/register?code=8xTTMr2f)          | ¥34   | 666 GB | 40              |
+| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)           | ¥55   | 600 GB | 64              |
+| [FreeCat](https://us.freecat.cc/register?code=czdF7PXY)                  | ¥50   | 500 GB | 90              |
+| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)                | ¥98   | 280 GB | 140             |
+
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 

@@ -35,17 +35,23 @@
 
 ## 机场推荐
 
-| 机场名称 | 价格 | 备注     |
-|------|----------|--------------|
-| [农夫山泉](https://www.nfsq.us/#/register?code=i1fXTMYk)    | 15元    | 200G不限时       |
-| [星轨](https://bd.srcloud.art/#/register?code=fvyGkr5j)    | 12元     | 60G不限时       |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)    | 38元     | 100G不限时       |
-| [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0)    | 37元     | 200G不限时      |
-| [自由猫](https://us.freecat.cc/register?code=czdF7PXY)    | 50元   | 500G不限时   |
-| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55元     | 600G不限时 |
-| [牛逼](https://6666b.idsduf.com/#/login?code=sT9kLfc6)    | 13元     | 200G不限时   |
-| [五毛](https://www.freebb.me/#/register?code=HNjWYnFT)    | 24元     | 1000G不限时     |
-| [直连](https://bnb.lat/buy/3)    | 5usdt     | 1年不限量       |
+* 以下机场按照流量付费，网站里有软件的使用和安装教程
+* 购买流量以后，不限制时间，流量用完为止
+
+| 名 称 | 价 格 | 流 量 | 节点数 |
+| :--- | :--- | :--- | :--- |
+| [农夫山泉](https://www.nfsq.us/#/register?code=RaUmorb2) | 15元 | 200G | 30个 |
+| [魔戒](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15元 | 130G | 48个 |
+| [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0) | 4.5元 | 10G | 42个 |
+| [网际快车](https://wjkc66.vip?c=REZUOC) | 7元 | 20G | 54个 |
+| [顶级机场](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG) | 12元 | 200G | 43个 |
+| [飞鸟](https://feiniaoyun.xyz/#/register?code=GpIqYOb5) | 10元 | 200G | 35个 |
+| [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 40个 |
+| [牛逼](https://6666b.idsduf.com/#/login?code=sT9kLfc6) | 13元 | 200G | 41个 |
+| [超实惠](https://web1.bby011.com/#/register?code=8xTTMr2f) | 34元 | 666G | 40个 |
+| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 64个 |
+| [自由猫](https://us.freecat.cc/register?code=czdF7PXY) | 50元 | 500G | 90个 |
+| [奈云](https://www.v2ny.me?path=register&code=05XjPGu5) | 98元 | 280G | 140个 |
 
 - leeulen60@gmail.com
 

@@ -5,7 +5,7 @@ type: docs
 
 ## sing-box介绍
 
-[sing-box](https://github.com/SagerNet/sing-box)是一款开源代理软件，它可以借助于服务器改变你访问互联网的ip地址，比如，你的所在的国家不支持[chatgpt](https://chatgpt.com/)，你就可以借助这款软件，sing-box软件类似于v2rayN、clash for window、clash.meta、[hiddify](https://hiddify.me/)、[v2box](https://v2box.pro/)、[shadorocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、[Karing](https://karing.biz), [flclash](https://flclash.xyz),[mahsang](https://mahsang.pro)、surge、[stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)等，但是它有很多新的特性。比如它在苹果软件商店是免费下载的，不需要付费下载，**sing-box**支持的协议有很多，比如shadowrockets、vmess、vless、reality、Trojan、hysteria2等协议。
+[sing-box](https://github.com/SagerNet/sing-box)是一款开源代理软件，它可以借助于服务器改变你访问互联网的ip地址，比如，你的所在的国家不支持[chatgpt](https://chatgpt.com/)，你就可以借助这款软件，sing-box软件类似于v2rayN、clash for window、clash.meta、[hiddify](https://hiddify.me/)、[v2box](https://v2box.pro/)、[shadorocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、[Karing](https://karing.biz), [flclash](https://flclash.xyz),[mahsang](https://mahsang.pro)、surge、[stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)、[streisand](https://streisand.onl/zh)等，但是它有很多新的特性。比如它在苹果软件商店是免费下载的，不需要付费下载，**sing-box**支持的协议有很多，比如shadowrockets、vmess、vless、reality、Trojan、hysteria2等协议。
 
 ![sing-box介绍](https://sing-box.info/img/sing-box介绍.jpg)
 
@@ -26,18 +26,23 @@ type: docs
 
 ## 机场推荐
 
+* 以下机场按照流量付费，网站里有软件的使用和安装教程
+* 购买流量以后，不限制时间，流量用完为止
 
-| 机场名称 | 价格 | 备注     |
-|------|----------|--------------|
-| [农夫山泉](https://07.nfsq.us/#/register?code=i1fXTMYk)    | 15元    | 200G不限时       |
-| [星轨](https://bd.srcloud.art/#/register?code=fvyGkr5j)    | 12元     | 60G不限时       |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)    | 38元     | 100G不限时       |
-| [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0)    | 37元     | 200G不限时      |
-| [自由猫](https://us.freecat.cc/register?code=czdF7PXY)    | 50元   | 500G不限时   |
-| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55元     | 600G不限时 |
-| [牛逼](https://6666b.idsduf.com/#/login?code=sT9kLfc6)    | 13元     | 200G不限时   |
-| [五毛](https://www.freebb.me/#/register?code=HNjWYnFT)    | 24元     | 1000G不限时     |
-| [直连](https://bnb.lat/buy/3)    | 5usdt     | 1年不限量       |
+| 名 称 | 价 格 | 流 量 | 节点数 |
+| :--- | :--- | :--- | :--- |
+| [农夫山泉](https://www.nfsq.us/#/register?code=RaUmorb2) | 15元 | 200G | 30个 |
+| [魔戒](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15元 | 130G | 48个 |
+| [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0) | 4.5元 | 10G | 42个 |
+| [网际快车](https://wjkc66.vip?c=REZUOC) | 7元 | 20G | 54个 |
+| [顶级机场](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG) | 12元 | 200G | 43个 |
+| [飞鸟](https://feiniaoyun.xyz/#/register?code=GpIqYOb5) | 10元 | 200G | 35个 |
+| [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 40个 |
+| [牛逼](https://6666b.idsduf.com/#/login?code=sT9kLfc6) | 13元 | 200G | 41个 |
+| [超实惠](https://web1.bby011.com/#/register?code=8xTTMr2f) | 34元 | 666G | 40个 |
+| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 64个 |
+| [自由猫](https://us.freecat.cc/register?code=czdF7PXY) | 50元 | 500G | 90个 |
+| [奈云](https://www.v2ny.me?path=register&code=05XjPGu5) | 98元 | 280G | 140个 |
 
 - leeulen60@gmail.com
 

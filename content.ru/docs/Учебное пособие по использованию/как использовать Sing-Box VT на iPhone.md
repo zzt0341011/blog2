@@ -48,18 +48,26 @@ vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&
 
 ![sing-box-vt-003.png](https://sing-box.info/img/sing-box-vt-0001.png)
 
-## Рекомендуемые прокси-провайдеры
+## Рекомендованные VPN-провайдеры
 
-| Поставщик услуг | Цена | Примечания |
-|---|---|---|
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 2USDT | 200G без ограничений по времени |
-| [Star Orbit](https://bd.srcloud.art/#/register?code=fvyGkr5j) | 2USDT | 60G без ограничений по времени |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0) | 5USDT | 200G без ограничений по времени |
-| [Internet Express](https://wjkc66.vip?c=REZUOC) | 1USDT | 20G без ограничений по времени |
-| [Byte Dog](https://user.bytedog.icu/#/register?code=GXPuAhzt) | 3USDT | 80G без ограничений по времени |
-| [Free Cat](https://us.freecat.cc/register?code=czdF7PXY) | 7USDT | 500G без ограничений по времени |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 8USDT | 600G без ограничений по времени |
-| [Direct Connection](https://bnb.lat/buy/3) | 5USDT | Безлимитный трафик на 1 год |
+* Следующие провайдеры взимают оплату в зависимости от объёма трафика, на их сайтах есть инструкции по установке и использованию программного обеспечения.
+* После покупки трафика **нет ограничения по времени** — использование продолжается, пока не израсходуется весь объём данных.
+
+| Название                                                               | Цена | Трафик | Количество узлов |
+| :--------------------------------------------------------------------- | :--- | :----- | :--------------- |
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=RaUmorb2)          | ¥15  | 200 ГБ | 30               |
+| [Властелин колец](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | ¥15  | 130 ГБ | 48               |
+| [Пикачу](https://pkhub.net/#/register?code=A6O9EIj0)                   | ¥4.5 | 10 ГБ  | 42               |
+| [Интернет-экспресс](https://wjkc66.vip?c=REZUOC)                       | ¥7   | 20 ГБ  | 54               |
+| [Топ VPN](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG)      | ¥12  | 200 ГБ | 43               |
+| [Летающая птица](https://feiniaoyun.xyz/#/register?code=GpIqYOb5)      | ¥10  | 200 ГБ | 35               |
+| [Один цент](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)     | ¥12  | 100 ГБ | 40               |
+| [AwesomeVPN](https://6666b.idsduf.com/#/login?code=sT9kLfc6)           | ¥13  | 200 ГБ | 41               |
+| [Супервыгодный](https://web1.bby011.com/#/register?code=8xTTMr2f)      | ¥34  | 666 ГБ | 40               |
+| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)         | ¥55  | 600 ГБ | 64               |
+| [FreeCat](https://us.freecat.cc/register?code=czdF7PXY)                | ¥50  | 500 ГБ | 90               |
+| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)              | ¥98  | 280 ГБ | 140              |
+
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 
