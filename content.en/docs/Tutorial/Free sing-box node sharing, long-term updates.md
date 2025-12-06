@@ -8,9 +8,13 @@
 
 * All nodes are sourced from the internet
 
-* If you need stable nodes, please purchase a subscription service
+* Node List
 
-* Node link: [https://sing-box.info/jiedian.txt](https://sing-box.info/jiedian.txt)
+
+
+```
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERFRlx1RDgzQ1x1RERGNSBcdTY1RTVcdTY3MkMgMjgiLA0KICAiYWRkIjogImhhYS5kYXNodWFpLmN5b3UiLA0KICAicG9ydCI6ICI0NTA1NiIsDQogICJpZCI6ICI5NTZjYTliMi0xNDE2LTQ3ZTctYjNhOC01NWI5MmQ0OTkyNzMiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogInRjcCIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJoYWEuZGFzaHVhaS5jeW91IiwNCiAgInBhdGgiOiAiLyIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
+```
 
 ## Recommended VPN Providers
 

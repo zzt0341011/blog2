@@ -1,7 +1,7 @@
 ##  Как использовать Sing-Box в версии для Windows --nekoray
 
 
-[Nekoray](https://github.com/MatsuriDayo/nekoray) — это программное обеспечение сетевого прокси, основанное на ядре Sing-Box и Xray. Оно имеет клиент Windows и клиент Linux. Его функции аналогичны v2rayN, clash.meta, [v2box](https://v2box.pro/ru),[shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), [hiddify](https://hiddify.me/ru),stash и т. д. Он прост в использовании, многофункциональен, кроссплатформен и не занимает памяти, поэтому поддерживает множество протоколов, включая Shadowrockets, Sing-Box, vmess, vless, Reality, Trogan, Hysteria2, WireGuard, Trojan, Trojan-Go. , NaïveProxy и другие протоколы.
+[Nekoray](https://github.com/MatsuriDayo/nekoray) — это программное обеспечение сетевого прокси, основанное на ядре Sing-Box и Xray. Оно имеет клиент Windows и клиент Linux. Его функции аналогичны v2rayN, clash.meta, [v2box](https://v2box.pro/ru),[shadowrocket](https://shadowrocket.ink/ru), [hiddify](https://hiddify.me/ru),stash и т. д. Он прост в использовании, многофункциональен, кроссплатформен и не занимает памяти, поэтому поддерживает множество протоколов, включая Shadowsocks, Sing-Box, vmess, [vless](https://vless.app/ru), Reality, Trogan, Hysteria2, WireGuard, Trojan, Trojan-Go. , NaïveProxy и другие протоколы.
 
 
 

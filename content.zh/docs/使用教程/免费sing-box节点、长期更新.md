@@ -1,4 +1,4 @@
-## 免费sing-box节点，2025年9月17日更新
+## 免费sing-box节点，更新日期：2025-12-01
 ### 免费节点、当天测试可用，导入sing-box客户端即可使用
 
 
@@ -9,8 +9,11 @@
 - 如果需要稳定的节点，请购买机场订阅
 
 
-- 节点连接：https://sing-box.info/jiedian.txt
+- 节点列表：
 
+```
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERFRlx1RDgzQ1x1RERGNSBcdTY1RTVcdTY3MkMgMjgiLA0KICAiYWRkIjogImhhYS5kYXNodWFpLmN5b3UiLA0KICAicG9ydCI6ICI0NTA1NiIsDQogICJpZCI6ICI5NTZjYTliMi0xNDE2LTQ3ZTctYjNhOC01NWI5MmQ0OTkyNzMiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogInRjcCIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJoYWEuZGFzaHVhaS5jeW91IiwNCiAgInBhdGgiOiAiLyIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
+```
 
 
 
@@ -24,13 +27,12 @@
 | :--- | :--- | :--- | :--- |
 | [农夫山泉](https://www.nfsq.us/#/register?code=RaUmorb2) | 15元 | 200G | 30个 |
 | [魔戒](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15元 | 130G | 48个 |
-| [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0) | 4.5元 | 10G | 42个 |
 | [网际快车](https://wjkc66.vip?c=REZUOC) | 7元 | 20G | 54个 |
 | [顶级机场](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG) | 12元 | 200G | 43个 |
 | [飞鸟](https://feiniaoyun.xyz/#/register?code=GpIqYOb5) | 10元 | 200G | 35个 |
 | [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 40个 |
 | [牛逼](https://6666b.idsduf.com/#/login?code=sT9kLfc6) | 13元 | 200G | 41个 |
-| [超实惠](https://web1.bby011.com/#/register?code=8xTTMr2f) | 34元 | 666G | 40个 |
+| [超实惠](https://cshjc.shop/register?code=GadIbTHc) | 34元 | 666G | 40个 |
 | [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 64个 |
 | [自由猫](https://us.freecat.cc/register?code=czdF7PXY) | 50元 | 500G | 90个 |
 | [奈云](https://www.v2ny.me?path=register&code=05XjPGu5) | 98元 | 280G | 140个 |

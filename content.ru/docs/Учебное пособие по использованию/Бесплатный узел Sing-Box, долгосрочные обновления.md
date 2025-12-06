@@ -1,4 +1,4 @@
-## Бесплатные узлы sing-box, обновлено 17 сентября 2025 года
+## Бесплатные узлы sing-box, Обновлено: 25.11.2025
 
 ### Бесплатные узлы, протестированы и доступны в тот же день, просто импортируйте их в клиент sing-box, чтобы использовать
 
@@ -10,7 +10,11 @@
 
 * Если вам нужны стабильные узлы, пожалуйста, приобретите подписку
 
-* Ссылка на узлы: [https://sing-box.info/jiedian.txt](https://sing-box.info/jiedian.txt)
+* Список узлов
+
+```
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERFRlx1RDgzQ1x1RERGNSBcdTY1RTVcdTY3MkMgMjgiLA0KICAiYWRkIjogImhhYS5kYXNodWFpLmN5b3UiLA0KICAicG9ydCI6ICI0NTA1NiIsDQogICJpZCI6ICI5NTZjYTliMi0xNDE2LTQ3ZTctYjNhOC01NWI5MmQ0OTkyNzMiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogInRjcCIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJoYWEuZGFzaHVhaS5jeW91IiwNCiAgInBhdGgiOiAiLyIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
+```
 
 ## Рекомендованные VPN-провайдеры
 
