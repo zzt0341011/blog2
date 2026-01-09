@@ -1,4 +1,4 @@
-## Free sing-box Nodes, Updated September 17, 2025
+## Free sing-box Nodes, Updated 25.11.2025
 
 ### Free nodes, tested and available on the same day, just import them into the sing-box client to use
 
