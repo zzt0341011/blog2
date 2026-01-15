@@ -28,24 +28,64 @@ type: docs
 
 * 以下机场按照流量付费，网站里有软件的使用和安装教程
 * 购买流量以后，不限制时间，流量用完为止
+* 如果网站无法访问，则说明已经被墙，更换其他网站即可
 
 | 名 称 | 价 格 | 流 量 | 节点数 |
 | :--- | :--- | :--- | :--- |
-| [农夫山泉](https://www.nfsq.us/#/register?code=RaUmorb2) | 15元 | 200G | 30个 |
-| [魔戒](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15元 | 130G | 48个 |
-| [网际快车](https://wjkc66.vip?c=REZUOC) | 7元 | 20G | 54个 |
-| [顶级机场](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG) | 12元 | 200G | 43个 |
-| [飞鸟](https://feiniaoyun.xyz/#/register?code=GpIqYOb5) | 10元 | 200G | 35个 |
+| [极速机场](https://jsjc.cfd/#/register?code=w7rsHzIL) | 8元 | 200G | 35个 |
+| [北美机场](https://www.northamericanairport-official-mirror.hair/#/register?code=j2rr2X4T) | 10元 | 1000G | 35个 |
+| [一元中转](https://yyzz.ink/#/register?code=mqini9Q0) | 12元 | 1年 | 40个 |
+| [996云](https://dash.996cloud.top/#/register?code=WO0oVqnE) | 12元 | 1年 | 42个 |
 | [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 40个 |
 | [牛逼](https://6666b.idsduf.com/#/login?code=sT9kLfc6) | 13元 | 200G | 41个 |
-| [超实惠](https://cshjc.shop/register?code=GadIbTHc) | 34元 | 666G | 40个 |
+| [魔戒](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15元 | 130G | 48个 |
+| [speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15元 | 100G | 42个 |
+| [农夫山泉](https://www.nfsq.us/#/register?code=i1fXTMYk)    | 15元   | 200G |32个|
+| [网际快车](https://wjkc66.vip?c=REZUOC) | 16元 | 100G | 54个 |
+| [赔钱机场](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19元 | 1000G | 37个 |
+| [kitty](https://kitty.su/#/register?code=FodKng1b) | 24元 | 1年 | 42个 |
+| [渔云机场](https://cloudfisher.net/web/#/login?code=NatdlqpR) | 40元 | 300G | 32个 |
+| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 40元 | 100G | 70个 |
+| [超实惠](https://cshjc.shop/register?code=GadIbTHc) | 51元 | 666G | 40个 |
 | [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 64个 |
-| [自由猫](https://us.freecat.cc/register?code=czdF7PXY) | 50元 | 500G | 90个 |
+| [千速猫](https://tmsreta.top/#/register?code=mmgD0jY7) | 68元 | 512G | 46个 |
 | [奈云](https://www.v2ny.me?path=register&code=05XjPGu5) | 98元 | 280G | 140个 |
+| [墨菲云](https://portal.mofeiyun.com/#/register?code=ugmD3VWT) | 0.5元 | 100G | 33个 |
 
 - leeulen60@gmail.com
 
 
+## 节点购买和使用教程
+
+- 节点是网络上的服务器，软件导入节点以后，手机就可以访问外部网络
+- 以网际快车机场为例，右键点击，[打开网际快车官网](https://wjkc66.vip?c=REZUOC)
+- 输入邮箱和密码，注册账号
+
+![kuaiche001.jpg](https://sing-box.info/img/kuaiche001.jpg)
+
+- 点击商店，购买套餐，这里我们选择16元100G不限时间套餐
+- 之后通过支付宝或者微信进行付款即可
+
+![kuaiche002.jpg](https://sing-box.info/img/kuaiche002.jpg)
+
+- 付款以后，点击使用教程--clash--订阅--复制订阅链接
+
+![kuaiche003.jpg](https://sing-box.info/img/kuaiche003.jpg)
+
+
+- 打开nekobox，点击右上角，找到分组设置，添加分组
+
+![kuaiche004.jpg](https://sing-box.info/img/kuaiche004.jpg)
+
+- 如图，输入订阅链接，保存
+
+![kuaiche005.jpg](https://sing-box.info/img/kuaiche005.jpg)
+
+- 测试链接，返回首页，点击中间小火箭，即可链接，
+- 也可以手动选择地区，
+- 可以看到这个[网际快车](https://快车.com?c=REZUOC)机场，有39个节点，已经运行了很多年，非常稳定
+
+![kuaiche006.jpg](https://sing-box.info/img/kuaiche006.jpg)
 
 - [免费sing-box节点分享、长期更新](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
 

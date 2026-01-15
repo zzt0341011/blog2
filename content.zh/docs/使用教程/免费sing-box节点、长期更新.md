@@ -345,7 +345,6 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERFRlx1RDgzQ1x1RERGNSBcdTY1
 
 | 名 称 | 价 格 | 流 量 | 节点数 |
 | :--- | :--- | :--- | :--- |
-| [极速机场](https://jsjc.cfd/#/register?code=w7rsHzIL) | 8元 | 200G | 35个 |
 | [北美机场](https://www.northamericanairport-official-mirror.hair/#/register?code=j2rr2X4T) | 10元 | 1000G | 35个 |
 | [一元中转](https://yyzz.ink/#/register?code=mqini9Q0) | 12元 | 1年 | 40个 |
 | [996云](https://dash.996cloud.top/#/register?code=WO0oVqnE) | 12元 | 1年 | 42个 |
@@ -357,7 +356,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERFRlx1RDgzQ1x1RERGNSBcdTY1
 | [网际快车](https://wjkc66.vip?c=REZUOC) | 16元 | 100G | 54个 |
 | [赔钱机场](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19元 | 1000G | 37个 |
 | [kitty](https://kitty.su/#/register?code=FodKng1b) | 24元 | 1年 | 42个 |
-| [渔云机场](https://cloudfisher.net/web/#/login?code=NatdlqpR) | 38元 | 300G | 32个 |
+| [渔云机场](https://cloudfisher.net/web/#/login?code=NatdlqpR) | 40元 | 300G | 32个 |
 | [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 40元 | 100G | 70个 |
 | [超实惠](https://cshjc.shop/register?code=GadIbTHc) | 51元 | 666G | 40个 |
 | [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 64个 |

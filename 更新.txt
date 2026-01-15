@@ -27,5 +27,5 @@ git push -u origin main
 
 git add .
 git commit -m "add blog2"
-git push -u origin main
 git push -f origin main
+git push -u origin main
