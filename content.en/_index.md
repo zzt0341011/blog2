@@ -1,71 +1,91 @@
 ---
-title: Sing-box GUI Client Tutorial
+title: sing-box GUI Client Download & Tutorial (Windows, Mac, Android, iOS)
+description: sing-box is a free, open-source universal proxy platform for Windows, Mac, Android, iOS, Linux and Apple TV. This guide covers downloading the sing-box GUI clients (nekobox, nekoray, GUI.for.SingBox, sing-box VT), importing nodes, and getting started, with support for Shadowsocks, VMess, VLESS, Reality, Trojan and Hysteria2.
+keywords:
+  - sing-box
+  - sing-box download
+  - sing-box GUI client
+  - sing-box tutorial
+  - nekobox
+  - nekoray
+  - GUI.for.SingBox
+  - VLESS
+  - Reality
+  - Hysteria2
 type: docs
 ---
 
-## Introduction to sing-box
+## What Is sing-box?
 
-[sing-box](https://github.com/SagerNet/sing-box) is an open source proxy software, it can change your ip address to access the internet with the help of a server, for example, if your country does not support [chatgpt](https://chatgpt.com/), you can use this software, sing-box software is similar to v2rayN, clash for window, clash.meta, [hiddify](https://hiddify.me/), [v2box](https://v2box.pro/), [shadowrocket](https://shadowrocket.ink), [Karing](https://karing.biz), [flclash](https://flclash.xyz),[mahsang](https://mahsang.pro), surge, [stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349),[npvtunnel](https://npvtunnel.dev/en/] etc., but it has many new features. For example, it is free to download from the Apple software store, no need to pay to download, sing-box supports many protocols, such as shadowsocks, vmess, [vless](https://velss.app), reality, Trojan, hysteria2 and other protocols.
+[sing-box](https://github.com/SagerNet/sing-box) is an open-source proxy app that uses servers to change the IP address you use to access the internet. For example, if [ChatGPT](https://chatgpt.com/) is not available in your country, this app can help you reach it. sing-box is similar to v2rayN, Clash for Windows, Clash.Meta, [hiddify](https://hiddify.me/zh), [v2box](https://v2box.pro/zh), [shadowrocket](https://shadowrocket.ink/zh), [Karing](https://karing.biz/zh), [flclash](https://flclash.xyz/zh), [mahsang](https://mahsang.pro/zh), Surge, [stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349), [streisand](https://streisand.onl/zh) and [npvtunnel](https://npvtunnel.dev/zh/), but it comes with many new features. For instance, it is free to download from the Apple App Store — no paid download required. **sing-box** supports a wide range of protocols, including Shadowsocks, VMess, [VLESS](https://vless.app/zh), Reality, Trojan and Hysteria2.
 
-![sing-box-xinxi](https://sing-box.info/img/singbox-xinxi.jpg)
+![Introduction to the sing-box cross-platform proxy app](https://sing-box.info/img/sing-box介绍.jpg)
 
-## What platforms does sing-box support?
+## Which Platforms Does sing-box Support?
 
-[sing-box](https://sing-box.info/) is a free cross-platform proxy software (The universal proxy platform), and the client supports use on Windows, Mac, Android, iOS, Linux, Apple TV and other platforms.
+[sing-box](https://sing-box.info/zh) is a free, cross-platform proxy app (The universal proxy platform). Its clients run on Windows, Mac, Android, iOS, Linux, Apple TV and more.
 
+## sing-box Download Links
 
-## sing-box download address
-
-
-| NO. | platform | software | Download | Kernel |
+| No. | Platform | App Name | Download | Core |
 |---|---|---|---|---|
-| 1 | Android | [nekobox](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-Android/) | [Click to download](https://sing-box.info/soft/NB4A-1.3.1-armeabi-v7a.apk) | sing-box |
-| 2 | windows | [nekoray-3.26](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/) | [Click to download](https://pan1.mene.lol/s/8kETK) | sing-box |
-| 3 | ios | [sing-box VT](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/) | [Click to download](https://apps.apple.com/us/app/sing-box-vt/id6673731168)  | sing-box |
-| 4 | windows | [GUI.for.SingBox](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-windows-gui.for.singbox/) | [Click to download](https://sing-box.info/soft/GUI.for.SingBox-windows-amd64.zip) | sing-box |
+| 1 | Android | [nekobox](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/) | [Download](https://pan1.mene.lol/s/5Xvia) | sing-box |
+| 2 | Windows | [nekoray-3.26](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/) | [Download](https://pan1.mene.lol/s/8kETK) | sing-box |
+| 3 | iOS | [sing-box VT](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%A6%82%E4%BD%95%E5%9C%A8iphone%E4%B8%8A%E4%BD%BF%E7%94%A8sing-box/) | [Download](https://apps.apple.com/us/app/sing-box-vt/id6673731168) | sing-box |
+| 4 | Windows | [GUI.for.SingBox](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/GUI.for.SingBox%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/) | [Download](https://sing-box.info/soft/GUI.for.SingBox-windows-amd64.zip) | sing-box |
 
-### Airport Recommendations
+## Recommended Proxy Services (Airports)
 
-* The following providers charge based on traffic usage. Their websites include software usage and installation tutorials.
-* After purchasing traffic, there is no time limit — the traffic remains valid until it is fully used.
-* If a website is inaccessible, it likely means it has been blocked; simply switch to another provider.
+* The services below are billed by traffic, and each website includes its own setup and installation tutorial.
+* Once you buy a data plan there is no time limit — the plan lasts until your traffic runs out.
+* If a website will not open, it has likely been blocked; simply try one of the other websites.
 
-| Name | Price | Traffic | Nodes |
+| Name | Price | Data | Nodes |
 | :--- | :--- | :--- | :--- |
-| [Mojie](https://1.jnk.ink/L4q20S) | ¥1 | 1GB | 30 |
-| [Wangji Express](https://1.jnk.ink/ad2RVl) | ¥7 | 20GB | 54 |
-| [Niubi](https://1.jnk.ink/LYet7x) | ¥14 | 200GB | 31 |
-| [Feitu](https://1.jnk.ink/bbXkiN) | ¥30 | 100GB | 80 |
-| [Nongfu Spring](https://1.jnk.ink/i1fXTMYk) | ¥45 | 200GB | 40 |
-| [Baobei Cloud](https://1.jnk.ink/xxPwfy) | ¥55 | 600GB | 64 |
-| [Freedom Cat](https://1.jnk.ink/haO8Dr) | ¥89 | 200GB | 71 |
-| [fscloud](https://1.jnk.ink/nKXcqQ) | ¥99 | 1000GB | 82 |
+| [Mojie](https://1.jnk.ink/L4q20S) | ¥1 | 1 GB | 30 |
+| [NetExpress](https://1.jnk.ink/ad2RVl) | ¥7 | 20 GB | 54 |
+| [Niubi](https://1.jnk.ink/LYet7x) | ¥14 | 200 GB | 31 |
+| [FeiTu](https://1.jnk.ink/bbXkiN) | ¥30 | 100 GB | 80 |
+| [Nongfu Spring](https://1.jnk.ink/i1fXTMYk) | ¥45 | 200 GB | 40 |
+| [Baobei Cloud](https://1.jnk.ink/xxPwfy) | ¥55 | 600 GB | 64 |
+| [Freedom Cat](https://1.jnk.ink/haO8Dr) | ¥89 | 200 GB | 71 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | ¥99 | 1000 GB | 82 |
 
+- leeulen60@gmail.com
 
+## How to Buy and Use Nodes
 
-* [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
+- A node is a server on the internet; once you import nodes into the app, your phone can access the outside network.
+- Using the NetExpress airport as an example, [open the NetExpress website](https://1.jnk.ink/ad2RVl).
+- Enter your email and password to register an account.
 
+![NetExpress airport registration page, sign up with email and password](https://sing-box.info/img/kuaiche001.jpg)
 
+- Click the store and buy a plan. Here we choose the ¥16 / 100G plan with no time limit.
+- Then pay with Alipay or WeChat.
 
+![Choosing the 100G plan in the airport store and paying](https://sing-box.info/img/kuaiche002.jpg)
 
-- [Free Sing-Box Network Nodes](https://sing-box.info/docs/Tutorial/Free-sing-box-node-sharing-long-term-updates/)
+- After payment, click the tutorial → Clash → Subscription → copy the subscription link.
 
-- [Download and Use Sing-Box GUI on Android Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-Android/)
+![Copying the airport's Clash subscription link](https://sing-box.info/img/kuaiche003.jpg)
 
-- [Download and Use Sing-Box GUI on windows Devices--gui.for.singbox](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-for-windows-gui.for.singbox/)
+- Open nekobox, click the top-right corner, find Group settings, and add a group.
 
-- [Download and Use Sing-Box GUI on windows Devices--nekoray](https://sing-box.info/docs/Tutorial/Download-and-Use-Sing-box-GUI-Client-on-Windows--n/)
+![Opening Group settings and adding a group in nekobox](https://sing-box.info/img/kuaiche004.jpg)
 
-- [Download and Use Sing-Box GUI on MAC Devices](https://sing-box.info/docs/Tutorial/How-to-use-sing-box-on-iPhone/)
+- As shown, paste the subscription link and save.
 
+![Entering the subscription link and saving it in nekobox](https://sing-box.info/img/kuaiche005.jpg)
 
+- Test the links, return to the home screen, and tap the rocket icon in the center to connect.
+- You can also select a region manually.
+- As you can see, this [NetExpress](https://1.jnk.ink/ad2RVl) airport has 39 nodes and has been running stably for many years.
 
+![Connecting on the nekobox home screen and manually selecting a node region](https://sing-box.info/img/kuaiche006.jpg)
 
-
-
-
-
-
-
-
-
+- [Free sing-box node sharing, updated regularly](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
+- [How to use sing-box on Android](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
+- [How to use sing-box on Windows — GUI.for.SingBox](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/GUI.for.SingBox%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
+- [How to use sing-box on Windows — nekoray](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/)
+- [How to use sing-box on Mac](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%A6%82%E4%BD%95%E5%9C%A8iphone%E4%B8%8A%E4%BD%BF%E7%94%A8sing-box/)
