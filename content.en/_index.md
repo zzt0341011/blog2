@@ -66,23 +66,25 @@ type: docs
 
 ![Choosing the 100G plan in the airport store and paying](https://sing-box.info/img/kuaiche002.jpg)
 
-- After payment, click the tutorial → Clash → Subscription → copy the subscription link.
+- After payment, click the tutorial → Universal Subscription → copy the subscription link.
 
-![Copying the airport's Clash subscription link](https://sing-box.info/img/kuaiche003.jpg)
+![Copying the airport's subscription link](https://sing-box.info/img/kuaiche003.jpg)
 
-- Open nekobox, click the top-right corner, find Group settings, and add a group.
+- Open the Android version of sing-box and tap the plus (+) button to add a profile.
+- Tap "Add manually".
 
-![Opening Group settings and adding a group in nekobox](https://sing-box.info/img/kuaiche004.jpg)
+![Adding a new profile manually in the Android sing-box app](https://sing-box.info/img/singbox112001.jpg)
 
-- As shown, paste the subscription link and save.
+- Enter a name, e.g. NetExpress.
+- As shown, tap "Remote", paste the subscription link, and tap Create.
 
-![Entering the subscription link and saving it in nekobox](https://sing-box.info/img/kuaiche005.jpg)
+![Entering the subscription link under Remote and creating the profile in sing-box](https://sing-box.info/img/singbox112002.jpg)
 
-- Test the links, return to the home screen, and tap the rocket icon in the center to connect.
-- You can also select a region manually.
+- Test the links, return to the home screen, and tap the button in the bottom-right corner to turn on the proxy.
+- Tap the folder button at the bottom to manually select a node.
 - As you can see, this [NetExpress](https://1.jnk.ink/ad2RVl) airport has 39 nodes and has been running stably for many years.
 
-![Connecting on the nekobox home screen and manually selecting a node region](https://sing-box.info/img/kuaiche006.jpg)
+![Connecting on the sing-box home screen and manually selecting a node region](https://sing-box.info/img/singbox112003.jpg)
 
 - [Free sing-box node sharing, updated regularly](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
 - [How to use sing-box on Android](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
