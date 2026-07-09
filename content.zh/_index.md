@@ -47,7 +47,7 @@ type: docs
 ## 节点购买和使用教程
 
 - 节点是网络上的服务器，软件导入节点以后，手机就可以访问外部网络
-- 以网际快车机场为例，右键点击，[打开网际快车官网](https://wjkc66.vip?c=REZUOC)
+- 以网际快车机场为例，右键点击，[打开网际快车官网](https://1.jnk.ink/ad2RVl)
 - 输入邮箱和密码，注册账号
 
 ![kuaiche001.jpg](https://sing-box.info/img/kuaiche001.jpg)
