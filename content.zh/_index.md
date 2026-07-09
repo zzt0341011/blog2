@@ -73,18 +73,18 @@ type: docs
 - 打开 安卓版，sing-box，点击加号添加配置
 - 点击手动添加
 
-![在 nekobox 中打开分组设置并添加分组](https://sing-box.info/img/singbox-112001.jpg)
+![在 nekobox 中打开分组设置并添加分组](https://sing-box.info/img/singbox112001.jpg)
 
 - 输入名称，网际快车
 - 如图，点击远程，粘贴订阅链接，点击创建
 
-![在 nekobox 中输入订阅链接并保存](https://sing-box.info/img/singbox-112002.jpg)
+![在 nekobox 中输入订阅链接并保存](https://sing-box.info/img/singbox112002.jpg)
 
 - 测试链接，返回首页，点击右下角按钮，开启代理
 - 点击下方文件夹按钮，可以手动选择节点
 - 可以看到这个 [网际快车](https://1.jnk.ink/ad2RVl) 机场有 39 个节点，已经运行了很多年，非常稳定
 
-![在 singbox 首页连接并手动选择节点地区](https://sing-box.info/img/singbox-112003.jpg)
+![在 singbox 首页连接并手动选择节点地区](https://sing-box.info/img/singbox112003.jpg)
 
 - [免费 sing-box 节点分享、长期更新](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
 - [安卓版 sing-box 使用方法](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
