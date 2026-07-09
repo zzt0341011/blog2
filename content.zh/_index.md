@@ -70,7 +70,7 @@ type: docs
 
 ![复制机场的 Clash 订阅链接](https://sing-box.info/img/kuaiche003.jpg)
 
-- 打开 sing-box，点击加号添加配置
+- 打开 安卓版，sing-box，点击加号添加配置
 - 点击手动添加
 
 ![在 nekobox 中打开分组设置并添加分组](https://sing-box.info/img/kuaiche004.jpg)
