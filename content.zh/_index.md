@@ -64,23 +64,25 @@ type: docs
 - 点击商店，购买套餐，这里我们选择 16 元 100G 不限时间套餐
 - 之后通过支付宝或微信付款即可
 
-![在机场商店选择 100G 套餐并付款](https://sing-box.info/img/kuaiche002.jpg)
+![在机场商店选择 20G 套餐并付款](https://sing-box.info/img/kuaiche002.jpg)
 
 - 付款以后，点击使用教程 → Clash → 订阅 → 复制订阅链接
 
 ![复制机场的 Clash 订阅链接](https://sing-box.info/img/kuaiche003.jpg)
 
-- 打开 nekobox，点击右上角，找到分组设置，添加分组
+- 打开 sing-box，点击加号添加配置
+- 点击手动添加
 
 ![在 nekobox 中打开分组设置并添加分组](https://sing-box.info/img/kuaiche004.jpg)
 
-- 如图，输入订阅链接，保存
+- 输入名称，网际快车
+- 如图，点击远程，粘贴订阅链接，点击创建
 
 ![在 nekobox 中输入订阅链接并保存](https://sing-box.info/img/kuaiche005.jpg)
 
-- 测试链接，返回首页，点击中间的小火箭即可连接
-- 也可以手动选择地区
-- 可以看到这个 [网际快车](https://快车.com?c=REZUOC) 机场有 39 个节点，已经运行了很多年，非常稳定
+- 测试链接，返回首页，点击右下角按钮，开启代理
+- 点击下方文件夹按钮，可以手动选择节点
+- 可以看到这个 [网际快车](https://1.jnk.ink/ad2RVl) 机场有 39 个节点，已经运行了很多年，非常稳定
 
 ![在 nekobox 首页连接并手动选择节点地区](https://sing-box.info/img/kuaiche006.jpg)
 
