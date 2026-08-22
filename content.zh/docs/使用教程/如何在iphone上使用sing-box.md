@@ -1,85 +1,105 @@
-## 介绍
-[sing-box VT](https://apps.apple.com/us/app/sing-box-vt/id6673731168) 是一款专为 iPhone 用户设计的多功能[vpn](https://getfreevpn.info/zh)，它还支持Mac，ipad，apple TV。提供一系列用于创建和管理网络代理服务器的功能。sing-box VT于2024年9月18日上线苹果平台，可以说是苹果平台为数不多的免费代理软件，它只有20多m，体积非常小，上线以来收到了很多用户的欢迎，此应用程序允许用户轻松设置客户端和透明代理，以适应各种网络需求。比起小火箭[shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)需要3美金，[stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)需要4美金来说，在苹果平台非常号好，和[v2box](https://v2box.pro/zh)一样可以免费下载，其设计注重速度和定制，适合普通用户和高级用户。
+---
+title: "如何在 iPhone 上使用 sing-box VT：免费代理客户端完整教程"
+description: "详细介绍 sing-box VT 在 iPhone、iPad、Mac、Apple TV 上的下载安装、订阅导入、启动代理方法。支持美国 Apple ID 下载，附机场推荐与免费节点资源。"
+keywords: ["sing-box VT", "sing-box iPhone", "sing-box 教程", "免费代理 iOS", "sing-box 下载", "iPhone VPN", "苹果代理软件", "sing-box 订阅导入"]
+weight: 10
+bookFlatSection: false
+---
 
-不仅如此，sing-box VT还支持管理本地、iCloud 和远程 sing-box 配置文件，提供灵活性和便利性。此外，sing-box VT 还包括特定于平台的功能实现，增强了其在不同环境中的可用性。凭借其免费许可，它为希望优化其网络配置而无需支付费用的用户提供了一个可访问的选项。
+## 介绍
+
+[sing-box VT](https://apps.apple.com/us/app/sing-box-vt/id6673731168) 是一款专为 iPhone 用户设计的多功能[代理客户端](https://getfreevpn.info/zh)，同时支持 Mac、iPad 和 Apple TV。它提供创建与管理网络代理服务器的完整功能。
+
+sing-box VT 于 2024 年 9 月 18 日正式上线苹果平台，是目前苹果平台为数不多的**免费**代理软件之一。应用体积仅 20 多 MB，非常轻量，上线后受到大量用户欢迎。它允许用户轻松设置客户端与透明代理，满足各种网络需求。
+
+与需要付费的 [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)（约 3 美元）和 [Stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)（约 4 美元）相比，sing-box VT 完全免费，体验与 [V2Box](https://v2box.pro/zh) 类似。其设计注重速度与高度定制，既适合普通用户，也满足高级用户的需求。
+
+此外，sing-box VT 支持管理本地、iCloud 以及远程 sing-box 配置文件，提供极高的灵活性与便利性。应用还针对不同平台做了专属功能优化，进一步提升了可用性。凭借免费许可，它成为希望优化网络配置却无需额外付费的用户的理想选择。
 
 ## 下载地址
 
-- [从苹果商店下载sing-box VT](https://apps.apple.com/us/app/sing-box-vt/id6673731168)
-- 需要指出的是，中国区没有这个软件，需要拥有美国苹果id才可以下载
-- 可发信息给我：leeulen60@gmail.com
+- [从 App Store 下载 sing-box VT](https://apps.apple.com/us/app/sing-box-vt/id6673731168)
+- **注意**：中国区 App Store 暂无此应用，需使用美国或其他非中国区 Apple ID 才能下载。
 
+### 使用免费共享 Apple ID 下载
 
+1. 退出当前 Apple ID，使用下方共享 ID 登录 App Store。
+2. 搜索关键词：**sing-box** 或 **sing-box VT**。
+3. 点击获取并安装。
 
-![sing-box-vt-003.png](https://sing-box.info/img/sing-box-vt-0003.png)
+**共享 ID 最后更新时间：2026 年 8 月 22 日**
 
+| 账号 | 密码 |
+|------|------|
+| ShannonWells76391@outlook.com | NRAWwfwD2K |
+| WilliamPacheco71269d@outlook.com | S48cQPJecF |
+| quodonnell@gmail.com | Dd10096da |
+| david7zksmunoz@hotmail.com | TzTx3!zd |
 
+如果以上 ID 失效，可访问以下网站购买临时美国 Apple ID（约 7 元）：
+
+[https://mall.ccbaohe.vip/](https://mall.ccbaohe.vip/)
+
+![sing-box VT 界面预览](https://sing-box.info/img/sing-box-vt-0003.png)
 
 ## 如何使用
 
-- 安装完软件以后，打开界面如下
+### 1. 打开应用
 
+安装完成后，打开 sing-box VT，主界面如下：
 
-![sing-box-vt-003.png](https://sing-box.info/img/sing-box-vt-0001.png)
+![sing-box VT 主界面](https://sing-box.info/img/sing-box-vt-0001.png)
 
-- 点击下方第三个按钮，扫码导入，或者粘贴连接
+### 2. 导入订阅
 
-![sing-box-vt-003.png](https://sing-box.info/img/sing-box-vt-0002.png)
+点击底部第三个按钮（配置 / Profiles），可通过**扫码**或**粘贴链接**导入订阅：
 
-- 扫描这个二维码，导入我建立的**sing-box节点**
+![导入配置界面](https://sing-box.info/img/sing-box-vt-0002.png)
 
+### 3. 获取订阅链接（以网际快车为例）
 
+推荐使用**网际快车**机场：流量不限时间，性价比高。
 
-![sing-box-vt-003.png](https://sing-box.info/img/singbox1-en00005.jpg)
+1. [点击注册网际快车](https://1.jnk.ink/ad2RVl)
+2. 进入「商店」，选择合适套餐并购买。
 
-- 如果导入失败，也可以尝试导入如下代码
+![选择套餐](https://sing-box.info/img/singbox-ios-1003.jpg)
 
-```
-vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fed%3D2560#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@151.101.0.155:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fed#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fedfp#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@151.101.2.165:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F%3Fed%3D1080%2Ftelegram%40v2ray%5C_alpha#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&sni=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F%3Fed%3D1080#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@151.101.0.155:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2FJoin-ELiV2RAY%3Fed%3D2560#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&sni=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F%3Fed%3D1080%2Ftelegram%40v2ray_alpha#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F%3Fed%3D1080%2Ftelegram%40v2ray_alpha#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&sni=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F%3Fed%3D1080%2Ftelegram%40v2ray_alpha#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fed%3D2560#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://53fa8faf-ba4b-4322-9c69-a3e5b1555049@join.e-l-i-v-2-r-a-y.fastly80-3.hosting-ip.com:80?encryption=none&security=none&sni=Join--E-L-i-V-2-R-A-Y.net&type=ws&host=Join--E-L-i-V-2-R-A-Y.net&path=%2Fchannel%2CELiV2RAY-channel%2CELiV2RAY-channel%2CELiV2RAY%3Fed%3D2560#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-vless://dfc1a9ab-6241-4b73-92f7-b299fc6b7751@104.26.12.101:2052?encryption=none&security=none&sni=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&type=ws&host=Yak-Khanda-kUn-eY-gUL.biNG.com.xn--cR8HaaaAaAAAaAaaAaAaAAaAAaaaAAAAAaAaaAaaaAaaaaAAaaAAAaaaaAa.xN--Cr8hAaAaaAaaAAAAAAaaaAAAaAAaaAaAaAAAAAA.TREPAspeEdTEsT.NEtrag.cOm.PX.Com.sh017.IR.XN--Cr8hAaaAaaAaaAaaaAAAaaaAaaAaaaAaAAAaaaA.yek.dDnS-ip.nEt&path=%2F#https%3A%2F%2Fbnb.lat%2Fbuy%2F3
-```
+3. 购买成功后，点击「使用教程」→「万能订阅」→「复制订阅地址」。
 
-- 返回首页，启动代理
+![复制订阅地址](https://sing-box.info/img/singbox-ios-1004.jpg)
 
-![sing-box-vt-003.png](https://sing-box.info/img/sing-box-vt-0001.png)
+4. 将复制的订阅链接粘贴到 sing-box VT 中完成导入。
 
-- sing-box VT由于在2024年9月18日才上线的[appstore](https://www.apple.com/app-store/)
-- 所以现在貌似还没有中文版，上面的图片是我翻译的，便于中国用户观看
-- 如果不喜欢使用英文版，也有其他软件可以选择，比如stash、[shadorocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、[v2box](https://v2box.pro/zh)、[karing](https://karing.biz/zh)等
+![粘贴订阅链接](https://sing-box.info/img/singbox-ios-1005.jpg)
+
+### 4. 启动代理
+
+返回首页，点击启动按钮即可开启代理。
+
+![启动代理](https://sing-box.info/img/singbox-ios-1006.jpg)
+
+> **提示**：sing-box VT 于 2024 年 9 月 18 日上线 App Store，目前界面仍为英文。以上截图已做中文翻译，方便国内用户理解。  
+> 如果不习惯英文界面，也可选择其他客户端，例如 [Stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)、[Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)、[V2Box](https://v2box.pro/zh)、[Karing](https://karing.biz/zh) 等。
+
 ## 机场推荐
 
-* 以下机场按照流量付费，网站里有软件的使用和安装教程
-* 购买流量以后，不限制时间，流量用完为止
+以下机场均按流量计费，购买后**不限制使用时间**，流量用完为止。网站内均提供详细的软件使用与安装教程。
 
-| 名 称 | 价 格 | 流 量 | 节点数 |
-| :--- | :--- | :--- | :--- |
-| [魔戒](https://1.jnk.ink/L4q20S) | 1元 | 1G | 30个 |
-| [网际快车](https://1.jnk.ink/ad2RVl) | 7元 | 20G | 54个 |
-| [牛逼](https://1.jnk.ink/LYet7x) | 14元 | 200G | 31个 |
-| [飞兔](https://1.jnk.ink/bbXkiN) | 30元 | 100G | 80个 |
-| [农夫山泉](https://1.jnk.ink/i1fXTMYk)    | 45元   | 200G |40个|
-| [宝贝云](https://1.jnk.ink/xxPwfy) | 55元 | 600G | 64个 |
-| [自由猫](https://1.jnk.ink/haO8Dr) | 89元 | 200G | 71个 |
-| [fscloud](https://1.jnk.ink/nKXcqQ) | 99元 | 1000G | 82个 |
+| 名称 | 价格 | 流量 | 节点数 |
+|:-----|:-----|:-----|:-------|
+| [魔戒](https://1.jnk.ink/L4q20S) | 1 元 | 1G | 30 个 |
+| [网际快车](https://1.jnk.ink/ad2RVl) | 7 元 | 20G | 54 个 |
+| [牛逼](https://1.jnk.ink/LYet7x) | 14 元 | 200G | 31 个 |
+| [飞兔](https://1.jnk.ink/bbXkiN) | 30 元 | 100G | 80 个 |
+| [农夫山泉](https://1.jnk.ink/i1fXTMYk) | 45 元 | 200G | 40 个 |
+| [宝贝云](https://1.jnk.ink/xxPwfy) | 55 元 | 600G | 64 个 |
+| [自由猫](https://1.jnk.ink/haO8Dr) | 89 元 | 200G | 71 个 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | 99 元 | 1000G | 82 个 |
 
-- leeulen60@gmail.com
-- [免费sing-box节点分享、长期更新](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
+## 相关资源
 
-- [安卓版sing-box使用方法](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
-
-- [windows版sing-box使用方法--gui.for.singbox](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/GUI.for.SingBox%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
-
-- [windows版sing-box使用方法--nekoray](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/)
-
+- [免费 sing-box 节点分享（长期更新）](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
+- [安卓版 sing-box 使用教程（NekoBox）](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
+- [Windows 版 sing-box 使用教程（GUI.for.SingBox）](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/GUI.for.SingBox%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
+- [Windows 版 sing-box 使用教程（NekoRay）](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/)
