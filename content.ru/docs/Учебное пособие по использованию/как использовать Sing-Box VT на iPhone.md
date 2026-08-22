@@ -1,91 +1,105 @@
-## Введение в Sing-Box VT
+---
+title: "Как использовать sing-box VT на iPhone: полное руководство по бесплатному прокси-клиенту"
+description: "Пошаговая инструкция по скачиванию, установке и настройке sing-box VT на iPhone, iPad, Mac и Apple TV. Включает советы по американскому Apple ID, импорт подписки, рекомендации по сервисам и бесплатные ноды."
+keywords: ["sing-box VT", "sing-box iPhone", "sing-box туториал", "бесплатный прокси iOS", "скачать sing-box", "iPhone VPN", "прокси для Apple", "подписка sing-box", "бесплатный VPN iOS"]
+weight: 10
+bookFlatSection: false
+---
 
+## Введение
 
-[Sing-Box VT](https://apps.apple.com/us/app/sing-box-vt/id6673731168) — это многофункциональная агентская платформа, специально разработанная для пользователей iPhone. Она также поддерживает Mac, iPad и Apple TV. Предоставляет ряд функций для создания сетевых прокси-серверов и управления ими. Sing-Box VT был запущен на платформе Apple 18 сентября 2024 года. Можно сказать, что это одно из немногих бесплатных агентских программ на платформе Apple. Его размер всего более 20 м, и он очень мал по размеру. запуск, его приветствовали многие пользователи. Это приложение позволяет пользователям легко настраивать клиенты и прозрачные прокси-серверы в соответствии с различными потребностями сети. По сравнению с [ShadowRocket](https://apps.apple.com/us/app/shadowrocket/id932747118), который стоит 3 доллара США, и [Stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349), который стоит 4 доллара США, он очень хорош на платформе Apple. Его дизайн ориентирован на скорость и настройку и подходит как для обычных, так и для опытных пользователей.
+[sing-box VT](https://apps.apple.com/us/app/sing-box-vt/id6673731168) — это многофункциональный [прокси-клиент](https://getfreevpn.info/zh), специально разработанный для пользователей iPhone. Также поддерживает Mac, iPad и Apple TV. Приложение предоставляет полный набор инструментов для создания и управления сетевыми прокси-серверами.
 
-Мало того, Sing-Box VT также поддерживает управление локальными профилями, профилями iCloud и удаленными профилями Sing-Box, обеспечивая гибкость и удобство. Кроме того, Sing-Box VT включает реализации функций, специфичных для конкретной платформы, что повышает удобство использования в различных средах. Благодаря бесплатной лицензии он предоставляет доступную возможность для пользователей, которые хотят оптимизировать конфигурацию своей сети без уплаты сборов.
+sing-box VT появился в App Store 18 сентября 2024 года и является одним из немногих **полностью бесплатных** прокси-приложений на платформе Apple. Размер приложения всего чуть больше 20 МБ — оно очень лёгкое и быстро завоевало популярность. С его помощью можно легко настроить клиентский и прозрачный прокси под любые сетевые задачи.
 
-## Скачать адрес
+В отличие от платных альтернатив вроде [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) (около 3 долларов) и [Stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349) (около 4 долларов), sing-box VT полностью бесплатен, по удобству сравним с [V2Box](https://v2box.pro/zh). Дизайн ориентирован на скорость и высокую степень кастомизации, поэтому подходит как новичкам, так и продвинутым пользователям.
 
-- [Загрузите Sing-Box VT из Apple Store](https://apps.apple.com/us/app/sing-box-vt/id6673731168)
-- Следует отметить, что это программное обеспечение недоступно в Китае, и для его загрузки вам необходим Apple ID в США.
+Кроме того, sing-box VT поддерживает управление локальными, iCloud и удалёнными конфигурациями sing-box, обеспечивая отличную гибкость и удобство. Для разных платформ реализованы специальные функции, повышающие удобство использования. Благодаря бесплатной лицензии это доступный вариант для тех, кто хочет оптимизировать сетевые настройки без дополнительных затрат.
 
+## Ссылки для скачивания
 
+- [Скачать sing-box VT из App Store](https://apps.apple.com/us/app/sing-box-vt/id6673731168)
+- **Важно**: В китайском App Store приложение пока недоступно. Для скачивания необходим американский или другой некитайский Apple ID.
 
-![sing-box-vt-003.png](https://sing-box.info/img/sing-box-vt-0003.png)
+### Скачивание с помощью бесплатного общего Apple ID
 
+1. Выйдите из текущего Apple ID и войдите с одним из общих ID ниже.
+2. Найдите в поиске **sing-box** или **sing-box VT**.
+3. Нажмите «Загрузить» и установите приложение.
 
+**Общие ID обновлены: 22 августа 2026 г.**
+
+| Аккаунт | Пароль |
+|---------|--------|
+| ShannonWells76391@outlook.com | NRAWwfwD2K |
+| WilliamPacheco71269d@outlook.com | S48cQPJecF |
+| quodonnell@gmail.com | Dd10096da |
+| david7zksmunoz@hotmail.com | TzTx3!zd |
+
+Если указанные ID больше не работают, можно купить временный американский Apple ID (около 7 юаней) на сайте:
+
+[https://mall.ccbaohe.vip/](https://mall.ccbaohe.vip/)
+
+![Предпросмотр интерфейса sing-box VT](https://sing-box.info/img/sing-box-vt-0003.png)
 
 ## Как использовать
 
-- После установки программного обеспечения откройте интерфейс следующим образом.
+### 1. Откройте приложение
 
+После установки запустите sing-box VT. Главный экран выглядит так:
 
-![sing-box-vt-003.png](https://sing-box.info/img/sing-box-vt-0001.png)
+![Главный экран sing-box VT](https://sing-box.info/img/sing-box-vt-0001.png)
 
-- Нажмите третью кнопку ниже, отсканируйте QR-код для импорта или вставьте ссылку.
+### 2. Импорт подписки
 
-![sing-box-vt-003.png](https://sing-box.info/img/sing-box-vt-0002.png)
+Нажмите третью кнопку внизу (Profiles / Config), затем импортируйте подписку через **сканирование QR-кода** или **вставку ссылки**:
 
-- Отсканируйте этот QR-код и импортируйте созданный мной узел Single-Box.
+![Экран импорта конфигурации](https://sing-box.info/img/sing-box-vt-0002.png)
 
+### 3. Получение ссылки подписки (пример: Wangji Kuaiche)
 
+Рекомендуем сервис **Wangji Kuaiche** (Межконтинентальный экспресс): без ограничения по времени, оплата только за трафик, отличное соотношение цены и качества.
 
-![sing-box-vt-003.png](https://sing-box.info/img/sing-box-vt-0004.png)
+1. [Зарегистрироваться на Wangji Kuaiche](https://1.jnk.ink/ad2RVl)
+2. Перейдите в «Магазин», выберите подходящий тариф и оплатите.
 
-- Если импорт не удался, вы также можете попробовать импортировать следующий код
+![Выбор тарифа](https://sing-box.info/img/singbox-ios-1003.jpg)
 
-```
-trojan://ba07a8af-5544-48ac-ab62-3b6c00a44fa6@hkdcrtc-e.catcat321.com:20041?security=tls&sni=de.catxstar.com&fp=qq&allowInsecure=1&type=tcp&headerType=none#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
-trojan://ba07a8af-5544-48ac-ab62-3b6c00a44fa6@hkdcrtc-e.catcat321.com:20041?security=tls&sni=de.catxstar.com&fp=safari&allowInsecure=1&type=tcp&headerType=none#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
-trojan://ba07a8af-5544-48ac-ab62-3b6c00a44fa6@hkdcrtc-e.catcat321.com:20041?security=tls&fp=firefox&allowInsecure=1&type=tcp&headerType=none#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
-trojan://ba07a8af-5544-48ac-ab62-3b6c00a44fa6@hkdcrtc-e.catcat321.com:20041?security=tls&fp=safari&allowInsecure=1&type=tcp&headerType=none#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
-trojan://ba07a8af-5544-48ac-ab62-3b6c00a44fa6@hkdcrtc-e.catcat321.com:20041?security=tls&sni=de.catxstar.com&fp=firefox&allowInsecure=1&type=tcp&headerType=none#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
-trojan://ba07a8af-5544-48ac-ab62-3b6c00a44fa6@hkdcrtc-e.catcat321.com:20041?security=tls&sni=hkdcrtc-e.catcat321.com&fp=chrome&allowInsecure=1&type=tcp&headerType=none#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
-```
+3. После покупки нажмите «Инструкция по использованию» → «Универсальная подписка» → «Скопировать адрес подписки».
 
-- Вернитесь на домашнюю страницу и запустите агент
+![Копирование адреса подписки](https://sing-box.info/img/singbox-ios-1004.jpg)
 
-![sing-box-vt-003.png](https://sing-box.info/img/sing-box-vt-0001.png)
+4. Вставьте скопированную ссылку в sing-box VT для завершения импорта.
 
-## Рекомендованные VPN-провайдеры
+![Вставка ссылки подписки](https://sing-box.info/img/singbox-ios-1005.jpg)
 
-* Следующие провайдеры взимают оплату в зависимости от объёма трафика, на их сайтах есть инструкции по установке и использованию программного обеспечения.
-* После покупки трафика **нет ограничения по времени** — использование продолжается, пока не израсходуется весь объём данных.
+### 4. Запуск прокси
 
-| Название | Цена | Трафик | Узлы |
-| :--- | :--- | :--- | :--- |
-| [Моцзе](https://1.jnk.ink/L4q20S) | 1 ¥ | 1 ГБ | 30 |
-| [Ванцзи Экспресс](https://1.jnk.ink/ad2RVl) | 7 ¥ | 20 ГБ | 54 |
-| [Нюби](https://1.jnk.ink/LYet7x) | 14 ¥ | 200 ГБ | 31 |
-| [Фэйту](https://1.jnk.ink/bbXkiN) | 30 ¥ | 100 ГБ | 80 |
-| [Нунфу Спринг](https://1.jnk.ink/i1fXTMYk) | 45 ¥ | 200 ГБ | 40 |
-| [Баобэй Клауд](https://1.jnk.ink/xxPwfy) | 55 ¥ | 600 ГБ | 64 |
-| [Фридом Кэт](https://1.jnk.ink/haO8Dr) | 89 ¥ | 200 ГБ | 71 |
-| [fscloud](https://1.jnk.ink/nKXcqQ) | 99 ¥ | 1000 ГБ | 82 |
+Вернитесь на главный экран и нажмите кнопку запуска, чтобы включить прокси.
 
+![Запуск прокси](https://sing-box.info/img/singbox-ios-1006.jpg)
 
-* [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
+> **Примечание**: sing-box VT вышел в App Store 18 сентября 2024 года, интерфейс пока на английском языке. Скриншоты выше переведены на китайский для удобства пользователей из Китая.  
+> Если английский интерфейс неудобен, можно выбрать другие клиенты: [Stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349), [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118), [V2Box](https://v2box.pro/zh) или [Karing](https://karing.biz/zh).
 
-### Стабильные VPN-узлы из восьми стран – годовая подписка 10 USDT
+## Рекомендуемые прокси-сервисы (аэропорты)
 
-1. **Цена:** 10 USDT в год. Включает узлы из следующих стран: США, Франция, Великобритания, Германия, Болгария, Сингапур, Япония, Польша.
-2. **Адрес для оплаты:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
-   **Сеть:** Arbitrum One
-3. Сделайте скриншот страницы с подтверждением успешной оплаты и отправьте его на email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
-4. После получения письма я вышлю вам VPN-узлы.
+Все перечисленные сервисы тарифицируются по трафику. После покупки **нет ограничения по времени** — используйте трафик до конца. На сайтах есть подробные инструкции по установке и использованию клиентов.
 
+| Название | Цена | Трафик | Количество узлов |
+|:---------|:-----|:-------|:-----------------|
+| [Magic Ring (魔戒)](https://1.jnk.ink/L4q20S) | 1 юань | 1G | 30 |
+| [Wangji Kuaiche](https://1.jnk.ink/ad2RVl) | 7 юаней | 20G | 54 |
+| [Niubi](https://1.jnk.ink/LYet7x) | 14 юаней | 200G | 31 |
+| [Flying Rabbit](https://1.jnk.ink/bbXkiN) | 30 юаней | 100G | 80 |
+| [Nongfu Spring](https://1.jnk.ink/i1fXTMYk) | 45 юаней | 200G | 40 |
+| [Baby Cloud](https://1.jnk.ink/xxPwfy) | 55 юаней | 600G | 64 |
+| [Freedom Cat](https://1.jnk.ink/haO8Dr) | 89 юаней | 200G | 71 |
+| [FS Cloud](https://1.jnk.ink/nKXcqQ) | 99 юаней | 1000G | 82 |
 
-- Если вам не нравится использовать английскую версию, есть другие варианты программного обеспечения, такие как stash, [shadorocket](https://apps.apple.com/us/app/shadowrocket/id932747118), [v2box](https://v2box.pro/), [karing](https://apps.apple.com/us/app/karing/id6472431552) и т. д.
-- Порекомендуйте относительно стабильные аэропорты：[Демонический мир](https://www.mojie.me/#/register?code=BpCuERz0)，Оплата по трафику, неограниченное время
+## Полезные ресурсы
 
-- [Вернитесь на домашнюю страницу и загрузите клиент Sing-Box.](https://sing-box.info/ru/)
-- [Бесплатный обмен узлами Sing-box, длительное обновление](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-%D1%83%D0%B7%D0%B5%D0%BB-Sing-Box-%D0%B4%D0%BE%D0%BB%D0%B3%D0%BE%D1%81%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/)
-
-- [Метод использования Sing-box для Android](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-Android-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82-Sing-Box-Nekobox/)
-
-- [Метод использования Sing-box для Windows - gui.for.singbox](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-GUI.for.SingBox/)
-
-- [Метод использования Sing-box для Windows - nekoray](https://sing-box.info/ru/docs/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D0%B5-%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/%D0%9A%D0%B0%D0%BA-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-Sing-Box-%D0%B2-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-Windows--n/)
-
-
+- [Бесплатные ноды sing-box (долгосрочные обновления)](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/%E5%85%8D%E8%B4%B9sing-box%E8%8A%82%E7%82%B9%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0/)
+- [Туториал по Android-версии sing-box (NekoBox)](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/sing-box%E5%AE%89%E5%8D%93%E7%89%88%E5%AE%A2%E6%88%B7%E7%AB%AFnekobox%E4%BD%BF%E7%94%A8/)
+- [Туториал по Windows-версии (GUI.for.SingBox)](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/GUI.for.SingBox%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/)
+- [Туториал по Windows-версии (NekoRay)](https://sing-box.info/zh/docs/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/windows%E7%89%88sing-box%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95--nekoray/)
