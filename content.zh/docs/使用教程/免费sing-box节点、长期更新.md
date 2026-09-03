@@ -1,4 +1,4 @@
-## 免费sing-box节点，更新日期：2026-08-25
+## 免费sing-box节点，更新日期：2026-09-03
 ### 免费节点、当天测试可用，导入sing-box客户端即可使用
 
 
@@ -12,17 +12,17 @@
 - 节点列表：
 
 ```
-vless://381dd087-9ceb-4c55-add3-904fe5d8b81c@151.242.168.239:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=frantax.my3cx.de&fp=qq&pbk=SiSky02wHz-S0TDHKFTdYhnrlT8Y3CfRsekZlcdLXDY&sid=fd55b698ee8c3629&type=tcp&headerType=none#vless-906607474
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.235:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&fp=ios&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&headerType=none&host=yahoo.com#vless-920405254
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.163:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&fp=ios&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&headerType=none&host=yahoo.com#vless-920421856
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.163:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&fp=ios&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&headerType=none#vless-920432772
-hysteria2://s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z@46.229.243.142:8080?sni=grape-turbo-fr.roxa.org&insecure=0#hysteria2-881553354
-vless://98673856-cd6f-4aa0-b2c9-d2ec90c0f47b@pl5.lckdwn.ru:443?encryption=none&security=none&type=ws&path=%2F#vless-881565830
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.202:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&fp=ios&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&headerType=none&host=yahoo.com#vless-719505550
-trojan://kakashka13222@194.9.172.236:1105?security=tls&sni=194.9.172.236&allowInsecure=1&type=tcp&headerType=none#trojan-865889893
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.202:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&fp=ios&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&headerType=none#vless-706369193
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.202:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=yahoo.com&fp=random&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&type=tcp&headerType=none#vless-860867501
-vless://7016f3dc-f768-ed38-13b9-dded45973b16@inetchnl-production-07be.up.railway.app:443?encryption=none&security=tls&sni=inetchnl-production-07be.up.railway.app&type=ws&path=%2Fws%2F7016f3dc-f768-ed38-13b9-dded45973b16#vless-916350746
+vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@104.17.151.92:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563343
+vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@cdnjs.com:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563354
+vless://42AD99DB-EC24-47B7-BE3D-8BEE715C2D2B@hk5-r.link-t7.com:10130?encryption=none&security=reality&sni=s0.awsstatic.com&fp=chrome&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE&sid=686c0ef0&type=grpc&authority=&serviceName=movie&mode=gun#vless-174920222
+hysteria2://dffb4c3d-1e84-4938-8881-cad917e8efb2@de1.apexvpn.space:443?sni=de1.apexvpn.space&insecure=1#hysteria2-1045025787
+vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@104.16.247.32:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563352
+vless://C1CE3941-AC6F-4E98-9791-3B33ABBAF64F@hk5-r.link-t7.com:10130?encryption=none&security=reality&sni=s0.awsstatic.com&alpn=http%2F1.1&fp=chrome&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE&sid=686c0ef0&type=grpc&authority=&serviceName=movie&mode=gun#vless-1093651145
+hysteria2://england_2_hysteria2_fastlane_35xzvlgum%3AfFOxlPsMH7zt0oMwFS4VAFw4LYxKxbRl@46.226.162.109:1935?sni=gb2.h.fastlanehosting.ru&insecure=0#hysteria2-1093669585
+vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@visit.honeywell.com:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563341
+vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@www.transunion.hk:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563227
+vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@152.69.229.110:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563344
+vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@www.ox.ac.uk:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100562206
 ```
 
 
