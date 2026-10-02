@@ -27,14 +27,17 @@ sing-box VT 于 2024 年 9 月 18 日正式上线苹果平台，是目前苹果�
 2. 搜索关键词：**sing-box** 或 **sing-box VT**。
 3. 点击获取并安装。
 
-**共享 ID 最后更新时间：2026 年 8 月 22 日**
+**共享 ID 最后更新时间：2026 年 10 月 02 日**
 
-| 账号 | 密码 |
-|------|------|
-| ShannonWells76391@outlook.com | NRAWwfwD2K |
-| WilliamPacheco71269d@outlook.com | S48cQPJecF |
-| quodonnell@gmail.com | Dd10096da |
-| david7zksmunoz@hotmail.com | TzTx3!zd |
+```
+qian2007495zhan@163.com ---- CkMNTrafY8
+tisacantara@hotmail.com ---- vU4RrgJxnS
+15623509212@163.com ---- 2pcWDxaabj
+pamela53chadwickmjj@outlook.com ---- ef6BRTCpTj
+18968225444@163.com ---- Q5bhPTtDvZ
+18235265599@163.com ---- jw6VpJ7g7w
+andersenproschvc2764@gmail.com ---- FAy8cCAE8R
+```
 
 如果以上 ID 失效，可访问以下网站购买临时美国 Apple ID（约 7 元）：
 
