@@ -17,7 +17,7 @@ type: docs
 
 ## sing-box 介绍
 
-[sing-box](https://github.com/SagerNet/sing-box) 是一款开源代理软件，它可以借助服务器改变你访问互联网的 IP 地址。比如，你所在的国家不支持 [ChatGPT](https://chatgpt.com/)，就可以借助这款软件访问。sing-box 类似于 v2rayN、Clash for Windows、Clash.Meta、[hiddify](https://hiddify.me/zh)、[v2box](https://v2box.pro/zh)、[shadowrocket](https://shadowrocket.ink/zh)、[Karing](https://karing.biz/zh)、[flclash](https://flclash.xyz/zh)、[mahsang](https://mahsang.pro/zh)、Surge、[stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)、[streisand](https://streisand.onl/zh)、[npvtunnel](https://npvtunnel.dev/zh/) 等，但它拥有许多新特性。例如它在苹果 App Store 是免费下载的，无需付费。**sing-box** 支持的协议非常丰富，包括 Shadowsocks、VMess、[VLESS](https://vless.app/zh)、Reality、Trojan、Hysteria2 等。
+[sing-box](https://github.com/SagerNet/sing-box) 是一款开源代理软件，它可以借助服务器改变你访问互联网的 IP 地址。比如，你所在的国家不支持 [ChatGPT](https://chatgpt.com/)，就可以借助这款软件访问。sing-box 类似于 v2rayN、Clash for Windows、Clash.Meta、[hiddify](https://hiddify.me/zh)、[v2box](https://v2box.pro/zh)、[shadowrocket](https://shadowrocket.ink/zh)、[Karing](https://karing.biz/zh)、[flclash](https://flclash.xyz/zh)、[mahsang](https://mahsang.pro/zh)、Surge、[stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349)、[streisand](https://streisand.onl/zh)、[npvtunnel](https://npvtunnel.dev/zh/) 、[happ](https://happ-vpn.pro/zh/)等，但它拥有许多新特性。例如它在苹果 App Store 是免费下载的，无需付费。**sing-box** 支持的协议非常丰富，包括 Shadowsocks、VMess、[VLESS](https://vless.app/zh)、Reality、Trojan、Hysteria2 等。
 
 ![sing-box 跨平台代理软件介绍](https://sing-box.info/img/sing-box介绍.jpg)
 
