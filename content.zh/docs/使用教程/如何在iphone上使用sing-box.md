@@ -27,16 +27,27 @@ sing-box VT 于 2024 年 9 月 18 日正式上线苹果平台，是目前苹果�
 2. 搜索关键词：**sing-box** 或 **sing-box VT**。
 3. 点击获取并安装。
 
-**共享 ID 最后更新时间：2026 年 10 月 02 日**
+**共享 ID 最后更新时间：2026 年 11 月 26 日**
 
 ```
-qian2007495zhan@163.com ---- CkMNTrafY8
-tisacantara@hotmail.com ---- vU4RrgJxnS
-15623509212@163.com ---- 2pcWDxaabj
-pamela53chadwickmjj@outlook.com ---- ef6BRTCpTj
-18968225444@163.com ---- Q5bhPTtDvZ
-18235265599@163.com ---- jw6VpJ7g7w
-andersenproschvc2764@gmail.com ---- FAy8cCAE8R
+| 账号 (Email) | 密码 (Password) |
+| --- | --- |
+| 13676850183@163.com | xMnB7z8abv |
+| orprobeso50@outlook.com | 6EJG1crZbk |
+| 13879513852@163.com | 6Vdws5f73Q |
+| rowenawoodard246042b@icloud.com | BgW5juwnAt |
+| madelyncravenlgzx5364@gmail.com | vN151Vd7Dy |
+| 15949487368@163.com | nZUy9dtqC5 |
+| KevizpiMe644@icloud.com | jBh1Vj8EH3 |
+| 13973516499@163.com | CNkYmfFQC1 |
+| 15266540367@163.com | CUBw82Syzr |
+| robertwang380@gmail.com | fgKXq3uWA6 |
+| 18389589711@163.com | 2btVt1a5cu |
+| jarvarisrivetteuf3409@gmail.com | VG7j2eeg4C |
+| 15356775593@163.com | bw6AWsZbwC |
+| 15173942116@163.com | qRFPASjVd7 |
+| 15906149988@163.com | vAE4kpw8hj |
+
 ```
 
 如果以上 ID 失效，可访问以下网站购买临时美国 Apple ID（约 7 元）：
